@@ -1,0 +1,1928 @@
+[
+  {
+    "id": 1,
+    "name": "Hồ Hoàn Kiếm & Đền Ngọc Sơn",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 30000,
+    "duration": 90,
+    "openingTime": "07:00",
+    "closingTime": "18:00",
+    "latitude": 21.0307,
+    "longitude": 105.8524,
+    "popularity": 0.99,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Đinh Tiên Hoàng, Hàng Trống, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 2,
+    "name": "Chợ Đồng Xuân",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 100000,
+    "duration": 75,
+    "openingTime": "08:00",
+    "closingTime": "18:00",
+    "latitude": 21.0381,
+    "longitude": 105.8495,
+    "popularity": 0.9,
+    "tags": [
+      "food",
+      "culture"
+    ],
+    "address": "Đồng Xuân, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 3,
+    "name": "Phố đi bộ Hồ Hoàn Kiếm & Phố cổ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "00:00",
+    "closingTime": "23:59",
+    "latitude": 21.0338,
+    "longitude": 105.8515,
+    "popularity": 0.98,
+    "tags": [
+      "nightlife",
+      "sightseeing"
+    ],
+    "address": "Khu phố cổ, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 4,
+    "name": "Kem Tràng Tiền",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 15000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 21.0247,
+    "longitude": 105.8555,
+    "popularity": 0.97,
+    "tags": [
+      "food"
+    ],
+    "address": "35 Tràng Tiền, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 5,
+    "name": "Lăng Chủ tịch Hồ Chí Minh & Quảng trường Ba Đình",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "07:30",
+    "closingTime": "11:00",
+    "latitude": 21.0368,
+    "longitude": 105.8347,
+    "popularity": 0.99,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "02 Hùng Vương, Điện Biên, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 6,
+    "name": "Hoàng thành Thăng Long",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 100000,
+    "duration": 120,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 21.0352,
+    "longitude": 105.8402,
+    "popularity": 0.92,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "19C Hoàng Diệu, Điện Biên, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 7,
+    "name": "Cột cờ Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 20000,
+    "duration": 45,
+    "openingTime": "09:00",
+    "closingTime": "17:00",
+    "latitude": 21.0325,
+    "longitude": 105.8399,
+    "popularity": 0.81,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "28A Điện Biên Phủ, Điện Biên, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 8,
+    "name": "Phủ Tây Hồ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 75,
+    "openingTime": "06:00",
+    "closingTime": "19:00",
+    "latitude": 21.0583,
+    "longitude": 105.8183,
+    "popularity": 0.9,
+    "tags": [
+      "culture"
+    ],
+    "address": "52 Đặng Thai Mai, Quảng An, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 9,
+    "name": "Bánh tôm Hồ Tây",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 100000,
+    "duration": 60,
+    "openingTime": "09:00",
+    "closingTime": "22:00",
+    "latitude": 21.0468,
+    "longitude": 105.8374,
+    "popularity": 0.85,
+    "tags": [
+      "food"
+    ],
+    "address": "01 Thanh Niên, Yên Phụ, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 10,
+    "name": "Thung lũng hoa Hồ Tây",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 120000,
+    "duration": 90,
+    "openingTime": "07:00",
+    "closingTime": "22:00",
+    "latitude": 21.0734,
+    "longitude": 105.8185,
+    "popularity": 0.82,
+    "tags": [
+      "sightseeing",
+      "nature"
+    ],
+    "address": "Ngã 3 Nhật Chiêu, Nhật Tân, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 11,
+    "name": "Bãi đá sông Hồng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 50000,
+    "duration": 90,
+    "openingTime": "06:00",
+    "closingTime": "19:00",
+    "latitude": 21.0772,
+    "longitude": 105.8335,
+    "popularity": 0.84,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Ngõ 264 Âu Cơ, Nhật Tân, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 12,
+    "name": "Đường ven Hồ Tây (Phố Trích Sài - Vệ Hồ)",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "23:00",
+    "latitude": 21.0552,
+    "longitude": 105.8142,
+    "popularity": 0.81,
+    "tags": [
+      "sightseeing"
+    ],
+    "address": "Đường Vệ Hồ, Xuân La, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 13,
+    "name": "Chùa Láng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.0247,
+    "longitude": 105.8021,
+    "popularity": 0.76,
+    "tags": [
+      "culture"
+    ],
+    "address": "116 Chùa Láng, Láng Thượng, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 14,
+    "name": "Gò Đống Đa",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 21.0124,
+    "longitude": 105.8235,
+    "popularity": 0.72,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "Phố Tây Sơn, Quang Trung, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 15,
+    "name": "Hồ Ba Mẫu",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 21.0135,
+    "longitude": 105.8406,
+    "popularity": 0.68,
+    "tags": [
+      "nature"
+    ],
+    "address": "Phương Liên, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 16,
+    "name": "Hồ Thiền Quang",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "22:00",
+    "latitude": 21.0185,
+    "longitude": 105.8458,
+    "popularity": 0.75,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Nguyễn Du, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 17,
+    "name": "Hồ Bảy Mẫu",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "22:00",
+    "latitude": 21.0138,
+    "longitude": 105.8456,
+    "popularity": 0.78,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Công viên Thống Nhất, Lê Đại Hành, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 18,
+    "name": "Chùa Quỳnh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 20.9998,
+    "longitude": 105.8546,
+    "popularity": 0.71,
+    "tags": [
+      "culture"
+    ],
+    "address": "Phố Chùa Quỳnh, Quỳnh Lôi, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 19,
+    "name": "Bảo tàng Dân tộc học Việt Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 150,
+    "openingTime": "08:30",
+    "closingTime": "17:00",
+    "latitude": 21.0403,
+    "longitude": 105.7986,
+    "popularity": 0.88,
+    "tags": [
+      "culture"
+    ],
+    "address": "Đường Nguyễn Văn Huyên, Quan Hoa, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 20,
+    "name": "Khu phố ẩm thực Chùa Hà",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 70000,
+    "duration": 60,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 21.0365,
+    "longitude": 105.7932,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "Phố Chùa Hà, Dịch Vọng, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 21,
+    "name": "Chùa Hà (Linh Bảo Tự)",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.0369,
+    "longitude": 105.7925,
+    "popularity": 0.9,
+    "tags": [
+      "culture"
+    ],
+    "address": "86 Chùa Hà, Dịch Vọng, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 22,
+    "name": "Trung tâm thương mại Vincom Mega Mall Royal City",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 150000,
+    "duration": 120,
+    "openingTime": "09:30",
+    "closingTime": "22:00",
+    "latitude": 21.0031,
+    "longitude": 105.8148,
+    "popularity": 0.89,
+    "tags": [
+      "shopping",
+      "nightlife"
+    ],
+    "address": "72A Nguyễn Trãi, Thượng Đình, Thanh Xuân, Hà Nội"
+  },
+  {
+    "id": 23,
+    "name": "Làng lụa Vạn Phúc",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "08:00",
+    "closingTime": "18:00",
+    "latitude": 20.9774,
+    "longitude": 105.7745,
+    "popularity": 0.83,
+    "tags": [
+      "culture",
+      "shopping"
+    ],
+    "address": "Phố Lụa, Vạn Phúc, Hà Đông, Hà Nội"
+  },
+  {
+    "id": 24,
+    "name": "Phố ẩm thực Triều Khúc",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 60000,
+    "duration": 60,
+    "openingTime": "10:00",
+    "closingTime": "21:00",
+    "latitude": 20.9839,
+    "longitude": 105.7975,
+    "popularity": 0.7,
+    "tags": [
+      "food"
+    ],
+    "address": "Đường Triều Khúc, Tân Triều, Thanh Trì, Hà Nội"
+  },
+  {
+    "id": 25,
+    "name": "Chợ đêm Phùng Khoang",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 50000,
+    "duration": 60,
+    "openingTime": "17:00",
+    "closingTime": "22:30",
+    "latitude": 20.9866,
+    "longitude": 105.7908,
+    "popularity": 0.72,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "address": "Phố Phùng Khoang, Trung Văn, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 26,
+    "name": "Công viên Thanh Xuân",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 21.0029,
+    "longitude": 105.7985,
+    "popularity": 0.75,
+    "tags": [
+      "nature"
+    ],
+    "address": "Hoàng Minh Giám, Nhân Chính, Thanh Xuân, Hà Nội"
+  },
+  {
+    "id": 27,
+    "name": "Ao làng Phùng Khoang",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 0,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 20.9855,
+    "longitude": 105.7895,
+    "popularity": 0.68,
+    "tags": [
+      "sightseeing"
+    ],
+    "address": "Phùng Khoang, Trung Văn, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 28,
+    "name": "Sân vận động Quốc gia Mỹ Đình",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "08:00",
+    "closingTime": "21:00",
+    "latitude": 21.0205,
+    "longitude": 105.7636,
+    "popularity": 0.88,
+    "tags": [
+      "sightseeing",
+      "adventure"
+    ],
+    "address": "01 Lê Đức Thọ, Mỹ Đình 1, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 29,
+    "name": "Cung Triển lãm Kiến trúc Quy hoạch Xây dựng Quốc gia",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 21.0055,
+    "longitude": 105.7848,
+    "popularity": 0.72,
+    "tags": [
+      "sightseeing"
+    ],
+    "address": "01 Đỗ Đức Dục, Mễ Trì, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 30,
+    "name": "Đền Đại Mỗ",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 20.9922,
+    "longitude": 105.7645,
+    "popularity": 0.69,
+    "tags": [
+      "culture"
+    ],
+    "address": "Phường Đại Mỗ, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 31,
+    "name": "Chợ Cầu Diễn",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 50000,
+    "duration": 60,
+    "openingTime": "07:00",
+    "closingTime": "18:00",
+    "latitude": 21.0418,
+    "longitude": 105.7628,
+    "popularity": 0.71,
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "address": "Đường Hồ Tùng Mậu, Cầu Diễn, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 32,
+    "name": "Làng gốm Bát Tràng",
+    "city": "Ha Noi",
+    "zoneCode": "HN5",
+    "zoneName": "Khu vực Vân Trì - Cổ Loa",
+    "estimatedCost": 50000,
+    "duration": 150,
+    "openingTime": "08:00",
+    "closingTime": "18:00",
+    "latitude": 20.9765,
+    "longitude": 105.9138,
+    "popularity": 0.91,
+    "tags": [
+      "culture",
+      "shopping"
+    ],
+    "address": "Xã Bát Tràng, Gia Lâm, Hà Nội"
+  },
+  {
+    "id": 33,
+    "name": "Công viên Yên Sở",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 150,
+    "openingTime": "06:00",
+    "closingTime": "19:00",
+    "latitude": 20.9648,
+    "longitude": 105.8562,
+    "popularity": 0.77,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Quốc lộ 1A, Yên Sở, Hoàng Mai, Hà Nội"
+  },
+  {
+    "id": 34,
+    "name": "Aeon Mall Long Biên",
+    "city": "Ha Noi",
+    "zoneCode": "HN5",
+    "zoneName": "Khu vực Vân Trì - Cổ Loa",
+    "estimatedCost": 200000,
+    "duration": 120,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 21.0274,
+    "longitude": 105.8986,
+    "popularity": 0.92,
+    "tags": [
+      "shopping",
+      "food"
+    ],
+    "address": "27 Cổ Linh, Long Biên, Hà Nội"
+  },
+  {
+    "id": 35,
+    "name": "Khu đô thị Ecopark (giáp ranh Hà Nội)",
+    "city": "Ha Noi",
+    "zoneCode": "HN5",
+    "zoneName": "Khu vực Vân Trì - Cổ Loa",
+    "estimatedCost": 100000,
+    "duration": 180,
+    "openingTime": "07:00",
+    "closingTime": "22:00",
+    "latitude": 20.9602,
+    "longitude": 105.9328,
+    "popularity": 0.86,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Xuân Quan, Văn Giang, Hưng Yên (Giáp Bát Tràng, Gia Lâm, Hà Nội)"
+  },
+  {
+    "id": 36,
+    "name": "Đền Phù Đổng (Đền Gióng Gia Lâm)",
+    "city": "Ha Noi",
+    "zoneCode": "HN5",
+    "zoneName": "Khu vực Vân Trì - Cổ Loa",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 21.0722,
+    "longitude": 105.9612,
+    "popularity": 0.75,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "Xã Phù Đổng, Gia Lâm, Hà Nội"
+  },
+  {
+    "id": 37,
+    "name": "Vườn Quốc gia Ba Vì",
+    "city": "Ha Noi",
+    "zoneCode": "HN2",
+    "zoneName": "Khu vực Sơn Tây - Ba Vì",
+    "estimatedCost": 60000,
+    "duration": 360,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.0811,
+    "longitude": 105.3675,
+    "popularity": 0.95,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "address": "Xã Tản Lĩnh, Ba Vì, Hà Nội"
+  },
+  {
+    "id": 38,
+    "name": "Làng cổ Đường Lâm",
+    "city": "Ha Noi",
+    "zoneCode": "HN2",
+    "zoneName": "Khu vực Sơn Tây - Ba Vì",
+    "estimatedCost": 20000,
+    "duration": 150,
+    "openingTime": "07:00",
+    "closingTime": "18:00",
+    "latitude": 21.1585,
+    "longitude": 105.4754,
+    "popularity": 0.88,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "Xã Đường Lâm, Sơn Tây, Hà Nội"
+  },
+  {
+    "id": 39,
+    "name": "Khu di tích Đền Sóc",
+    "city": "Ha Noi",
+    "zoneCode": "HN4",
+    "zoneName": "Khu vực Đền Sóc - Hồ Đồng Quan",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "07:00",
+    "closingTime": "18:00",
+    "latitude": 21.2875,
+    "longitude": 105.8165,
+    "popularity": 0.82,
+    "tags": [
+      "culture",
+      "nature"
+    ],
+    "address": "Xã Phù Linh, Sóc Sơn, Hà Nội"
+  },
+  {
+    "id": 40,
+    "name": "Hồ Đồng Quan (Sóc Sơn)",
+    "city": "Ha Noi",
+    "zoneCode": "HN4",
+    "zoneName": "Khu vực Đền Sóc - Hồ Đồng Quan",
+    "estimatedCost": 50000,
+    "duration": 150,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.2782,
+    "longitude": 105.8085,
+    "popularity": 0.78,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "address": "Xã Quang Tiến, Sóc Sơn, Hà Nội"
+  },
+  {
+    "id": 41,
+    "name": "Quần thể danh thắng Chùa Hương",
+    "city": "Ha Noi",
+    "zoneCode": "HN3",
+    "zoneName": "Khu vực Hương Sơn - Quan Sơn",
+    "estimatedCost": 200000,
+    "duration": 360,
+    "openingTime": "06:00",
+    "closingTime": "17:30",
+    "latitude": 20.6186,
+    "longitude": 105.7445,
+    "popularity": 0.98,
+    "tags": [
+      "culture",
+      "adventure",
+      "nature"
+    ],
+    "address": "Xã Hương Sơn, Mỹ Đức, Hà Nội"
+  },
+  {
+    "id": 42,
+    "name": "Việt Phủ Thành Chương",
+    "city": "Ha Noi",
+    "zoneCode": "HN4",
+    "zoneName": "Khu vực Đền Sóc - Hồ Đồng Quan",
+    "estimatedCost": 150000,
+    "duration": 120,
+    "openingTime": "09:00",
+    "closingTime": "17:00",
+    "latitude": 21.2712,
+    "longitude": 105.7768,
+    "popularity": 0.86,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Xã Hiền Ninh, Sóc Sơn, Hà Nội"
+  },
+  {
+    "id": 43,
+    "name": "Nhà hát Lớn Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 21.0243,
+    "longitude": 105.8576,
+    "popularity": 0.85,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Số 1 Tràng Tiền, Phan Chu Trinh, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 44,
+    "name": "Nhà thờ Lớn Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "08:00",
+    "closingTime": "21:00",
+    "latitude": 21.0288,
+    "longitude": 105.8489,
+    "popularity": 0.92,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Số 40 Nhà Chung, Hàng Trống, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 45,
+    "name": "Vườn Bách Thảo Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 10000,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 21.0412,
+    "longitude": 105.8315,
+    "popularity": 0.78,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Số 3 Hoàng Hoa Thám, Ngọc Hà, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 46,
+    "name": "Đền Quán Thánh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 10000,
+    "duration": 45,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 21.0431,
+    "longitude": 105.8365,
+    "popularity": 0.8,
+    "tags": [
+      "culture"
+    ],
+    "address": "Đường Thanh Niên, Quán Thánh, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 47,
+    "name": "Bảo tàng Mỹ thuật Việt Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 90,
+    "openingTime": "08:30",
+    "closingTime": "17:00",
+    "latitude": 21.0306,
+    "longitude": 105.8371,
+    "popularity": 0.83,
+    "tags": [
+      "culture"
+    ],
+    "address": "66 Nguyễn Thái Học, Điện Biên, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 48,
+    "name": "Chùa Trấn Quốc",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "08:00",
+    "closingTime": "16:30",
+    "latitude": 21.0479,
+    "longitude": 105.8368,
+    "popularity": 0.94,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Số 46 Thanh Niên, Yên Phụ, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 49,
+    "name": "Văn Miếu - Quốc Tử Giám",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 70000,
+    "duration": 90,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 21.0275,
+    "longitude": 105.8355,
+    "popularity": 0.98,
+    "tags": [
+      "culture",
+      "history"
+    ],
+    "address": "58 Quốc Tử Giám, Văn Miếu, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 50,
+    "name": "Chùa Phúc Khánh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.0039,
+    "longitude": 105.8205,
+    "popularity": 0.85,
+    "tags": [
+      "culture"
+    ],
+    "address": "382 Tây Sơn, Thịnh Quang, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 51,
+    "name": "Phố ẩm thực Tôn Thất Tùng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 80000,
+    "duration": 60,
+    "openingTime": "15:00",
+    "closingTime": "22:30",
+    "latitude": 21.0052,
+    "longitude": 105.8306,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "Phố Tôn Thất Tùng, Khương Thượng, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 52,
+    "name": "Công viên Thống Nhất",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "22:00",
+    "latitude": 21.0156,
+    "longitude": 105.8442,
+    "popularity": 0.8,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "354A Lê Duẩn, Phương Liên, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 53,
+    "name": "Khu phố ăn vặt Ngõ Tự Do",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 70000,
+    "duration": 60,
+    "openingTime": "15:00",
+    "closingTime": "22:00",
+    "latitude": 20.9991,
+    "longitude": 105.8436,
+    "popularity": 0.79,
+    "tags": [
+      "food"
+    ],
+    "address": "Ngõ Tự Do, Đồng Tâm, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 54,
+    "name": "Đền Hai Bà Trưng (Đồng Nhân)",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 21.0116,
+    "longitude": 105.8576,
+    "popularity": 0.74,
+    "tags": [
+      "culture"
+    ],
+    "address": "12 Hương Viên, Đồng Nhân, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 55,
+    "name": "Công viên Cầu Giấy",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 21.0285,
+    "longitude": 105.7905,
+    "popularity": 0.78,
+    "tags": [
+      "nature"
+    ],
+    "address": "Phố Thành Thái, Dịch Vọng, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 56,
+    "name": "Bảo tàng Thiên nhiên Việt Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 75,
+    "openingTime": "08:30",
+    "closingTime": "16:30",
+    "latitude": 21.0454,
+    "longitude": 105.7995,
+    "popularity": 0.81,
+    "tags": [
+      "culture"
+    ],
+    "address": "18 Hoàng Quốc Việt, Nghĩa Đô, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 57,
+    "name": "Công viên Nghĩa Đô",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 21.0416,
+    "longitude": 105.7954,
+    "popularity": 0.76,
+    "tags": [
+      "nature"
+    ],
+    "address": "Đường Nguyễn Văn Huyên, Dịch Vọng, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 58,
+    "name": "Bảo tàng Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 30000,
+    "duration": 120,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 21.0068,
+    "longitude": 105.7842,
+    "popularity": 0.8,
+    "tags": [
+      "culture"
+    ],
+    "address": "Đường Phạm Hùng, Mễ Trì, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 59,
+    "name": "Khu phố Hàn Quốc Mỹ Đình (The Manor / Mễ Trì)",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 150000,
+    "duration": 90,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 21.0145,
+    "longitude": 105.7772,
+    "popularity": 0.85,
+    "tags": [
+      "food",
+      "shopping"
+    ],
+    "address": "Khu đô thị Mỹ Đình - Mễ Trì, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 60,
+    "name": "Cầu Long Biên & Bãi giữa sông Hồng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 21.0435,
+    "longitude": 105.8588,
+    "popularity": 0.88,
+    "tags": [
+      "sightseeing",
+      "history"
+    ],
+    "address": "Cầu Long Biên, Phúc Xá, Ba Đình / Ngọc Thụy, Long Biên, Hà Nội"
+  },
+  {
+    "id": 61,
+    "name": "Bún Ốc Sườn 57 - Hai Bà Trưng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 55000,
+    "duration": 30,
+    "openingTime": "10:30",
+    "closingTime": "23:30",
+    "latitude": 21.026966326915694,
+    "longitude": 105.84410406458213,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "57 Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 62,
+    "name": "Bún ốc cô Huệ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.037710153744268,
+    "longitude": 105.85122771853291,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "43 Nguyễn Siêu, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 63,
+    "name": "Bún ốc ngõ chợ Đồng Xuân",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "07:30",
+    "closingTime": "17:30",
+    "latitude": 21.037593272446795,
+    "longitude": 105.84985970663823,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "chợ Đồng Xuân, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 64,
+    "name": "Bánh Cuốn Bà Hoành",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "20:00",
+    "latitude": 21.013836578729514,
+    "longitude": 105.84955346643177,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "66 P. Tô Hiến Thành, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 65,
+    "name": "Lòng Nướng Phố Gầm Cầu - Địa điểm ăn tối ngon tại Hà Nội - Quán Cô Quỳnh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 95000,
+    "duration": 30,
+    "openingTime": "17:00",
+    "closingTime": "22:00",
+    "latitude": 21.039756465548326,
+    "longitude": 105.84870130876159,
+    "popularity": 0.7,
+    "tags": [
+      "food"
+    ],
+    "address": "20 P.Gầm Cầu, Đồng Xuân, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 66,
+    "name": "Lòng Nướng Phố Gầm Cầu - Địa điểm ăn tối ngon tại Hà Nội - Bò Nướng 1A",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 95000,
+    "duration": 30,
+    "openingTime": "17:00",
+    "closingTime": "22:00",
+    "latitude": 21.039042625690122,
+    "longitude": 105.84772013335117,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "1A P. Gầm Cầu, Hàng Mã, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 67,
+    "name": "Lòng Nướng Phố Gầm Cầu - Địa điểm ăn tối ngon tại Hà Nội - Bò Nầm Nướng Tiền Giang số 6",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 95000,
+    "duration": 30,
+    "openingTime": "17:00",
+    "closingTime": "22:00",
+    "latitude": 21.040047492249013,
+    "longitude": 105.84946530876117,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "6 P. Gầm Cầu, Đồng Xuân, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 68,
+    "name": "Long Vi Dung Nộm Thịt Bò Khô - Hồ Hoàn Kiếm",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:30",
+    "latitude": 21.032292332401507,
+    "longitude": 105.85313841246018,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "23 Hồ Hoàn Kiếm, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 69,
+    "name": "Bún Chả Hương Liên",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 95000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "20:00",
+    "latitude": 21.01826747575637,
+    "longitude": 105.85386040876028,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "24 P. Lê Văn Hưu, Phan Chu Trinh, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 70,
+    "name": "Bún Chả Hàng Quạt",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 60000,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "22:30",
+    "latitude": 21.03329995912978,
+    "longitude": 105.84887175665007,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "Ngõ 74 Hàng Quạt, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 71,
+    "name": "Bún chả số 1 Hàng Mành",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 95000,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "23:00",
+    "latitude": 21.032389477477103,
+    "longitude": 105.84832751245959,
+    "popularity": 0.6,
+    "tags": [
+      "food"
+    ],
+    "address": "1 P. Hàng Mành, Hàng Gai, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 72,
+    "name": "Bún Thang Bà Đức - Quán bún thang ngon, rẻ Cầu Gỗ, Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 50000,
+    "duration": 30,
+    "openingTime": "18:00",
+    "closingTime": "22:00",
+    "latitude": 21.03242993947676,
+    "longitude": 105.85280874778702,
+    "popularity": 0.38,
+    "tags": [
+      "food"
+    ],
+    "address": "48 Cầu Gỗ, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 73,
+    "name": "Bún Ngan Nhàn",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 40000,
+    "duration": 30,
+    "openingTime": "09:30",
+    "closingTime": "15:00",
+    "latitude": 21.033554476380143,
+    "longitude": 105.85254036643202,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "11 Ng. Trung Yên, Hàng Bạc, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 74,
+    "name": "Tào Phớ Jelly Bean",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 16000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "21:45",
+    "latitude": 21.021140206658618,
+    "longitude": 105.8481534241025,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "28 Quang Trung, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 75,
+    "name": "Chè Mười Sáu",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 17500,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "18:30",
+    "latitude": 21.01823252280893,
+    "longitude": 105.85282430351214,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "16 Ngô Thì Nhậm, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 76,
+    "name": "Phở gà Tiến",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 75000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "13:00",
+    "latitude": 21.04323682061209,
+    "longitude": 105.8436892682824,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "103 P. Nguyễn Trường Tộ, Quán Thánh, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 77,
+    "name": "Phở 49 Bát Đàn",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 55000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "10:00",
+    "latitude": 21.03401503536568,
+    "longitude": 105.84676821061073,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "49 P. Bát Đàn, Cửa Đông, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 78,
+    "name": "Phở 10 Lý Quốc Sư",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 77500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:50",
+    "latitude": 21.030670364194343,
+    "longitude": 105.84875999526805,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "10 P. Lý Quốc Sư, Hàng Trống, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 79,
+    "name": "Cháo sườn Ngõ Huyện",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "11:00",
+    "closingTime": "18:30",
+    "latitude": 21.02988837841828,
+    "longitude": 105.84897765636461,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "61A Ngõ Huyện, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 80,
+    "name": "Nem nướng Ấu Triệu",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 60000,
+    "duration": 30,
+    "openingTime": "14:00",
+    "closingTime": "23:30",
+    "latitude": 21.02929749928339,
+    "longitude": 105.84909567329558,
+    "popularity": 0.6,
+    "tags": [
+      "food"
+    ],
+    "address": "10 Ấu Triệu, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 81,
+    "name": "Cơm sườn Đào Duy Từ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 87500,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:30",
+    "latitude": 21.03528014411984,
+    "longitude": 105.85308702410356,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "số 47 Đào Duy Từ, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 82,
+    "name": "Bò tơ Quán Mộc - Bò Tơ Quán Mộc Hà Đông",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 250000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 20.983548867574687,
+    "longitude": 105.7702143532252,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "88 P. Tố Hữu, Ngã tư, Hà Đông, Hà Nội"
+  },
+  {
+    "id": 83,
+    "name": "Bò tơ Quán Mộc - Bò Tơ Quán Mộc 84 Ngọc Khánh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 350000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 21.026910954811303,
+    "longitude": 105.81759127992481,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "84 P. Ngọc Khánh, Giảng Võ, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 84,
+    "name": "Bò tơ Quán Mộc - Bò Tơ Quán Mộc Văn Quán",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 250000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 20.97810554623852,
+    "longitude": 105.79245732595194,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "14 BT7, KĐT, Hà Đông, Hà Nội"
+  },
+  {
+    "id": 85,
+    "name": "Bò tơ Quán Mộc - Bò Tơ Quán Mộc Thái Thịnh",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 250000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 21.008469847007227,
+    "longitude": 105.82038555108903,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "102 P. Thái Thịnh, Ngã Tư Sở, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 86,
+    "name": "Mỳ gà tần Hàng Bồ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 80000,
+    "duration": 30,
+    "openingTime": "17:30",
+    "closingTime": "23:30",
+    "latitude": 21.034162395547607,
+    "longitude": 105.8495984838973,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "số 24 Hàng Bồ, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 87,
+    "name": "Bánh đúc nóng phố Lê Ngọc Hân",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 35000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "22:00",
+    "latitude": 21.01688566185773,
+    "longitude": 105.85497569526733,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "ngõ 8 Lê Ngọc Hân, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 88,
+    "name": "Bún Miến Ngan Minh Thu",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 32500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "14:00",
+    "latitude": 21.03183619439999,
+    "longitude": 105.84922474643483,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "31 Lý Quốc Sư, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 89,
+    "name": "Phở chiên giòn 206 Khâm Thiên",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 52500,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "23:30",
+    "latitude": 21.019397685155074,
+    "longitude": 105.83557619711651,
+    "popularity": 0.68,
+    "tags": [
+      "food"
+    ],
+    "address": "số 206 Khâm Thiên, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 90,
+    "name": "Chào Bạn Vietnamese Restaurant",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 200000,
+    "duration": 30,
+    "openingTime": "11:30",
+    "closingTime": "14:10",
+    "latitude": 21.067289991466442,
+    "longitude": 105.82426422410414,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "Villa 28, Ngõ 11 - Tô Ngọc Vân, Quảng An, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 91,
+    "name": "Xới Cơm - Tiệm ăn gia đình",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 150000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "14:00",
+    "latitude": 21.01450925537875,
+    "longitude": 105.81309447992501,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "36 P. Láng Hạ, Láng Hạ, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 92,
+    "name": "Quán Bánh Giò Cô Béo",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 70000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 21.04269972765249,
+    "longitude": 105.8345094952682,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "3 Đ. Thụy Khuê, Thuỵ Khuê, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 93,
+    "name": "Nem Chua Rán Bà Cụ",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 60000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 21.031744376222242,
+    "longitude": 105.84807067353643,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "38 P. Hàng Bông, Hàng Bông, Hoàn Kiếm, Hà Nội"
+  },
+  {
+    "id": 94,
+    "name": "Quán Lẩu Cua Đồng 685",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 250000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 21.077272479361433,
+    "longitude": 105.81479401061162,
+    "popularity": 0.74,
+    "tags": [
+      "food"
+    ],
+    "address": "685 Đ. Lạc Long Quân, Phú Thượng, Tây Hồ, Hà Nội"
+  },
+  {
+    "id": 95,
+    "name": "Số 13 lò đúc - phở thìn",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 75000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 21.021435787955976,
+    "longitude": 105.856540426603,
+    "popularity": 0.96,
+    "tags": [
+      "food"
+    ],
+    "address": "13 P. Lò Đúc, Phạm Đình Hổ, Hai Bà Trưng, Hà Nội"
+  },
+  {
+    "id": 96,
+    "name": "Phở Thìn Mỹ Đình",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 75000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 21.018988764727666,
+    "longitude": 105.77912751120718,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "CT9 Mỹ Đình Sông Đà, Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 97,
+    "name": "Bún Ốc Gia Truyền Bà Thoa - Kim Mã Thượng",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "19:00",
+    "latitude": 21.035876871027423,
+    "longitude": 105.81302230876078,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "Ng. 7 P. Liễu Giai/2C2 P. Kim Mã Thượng, Cống Vị, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 98,
+    "name": "Phở Gà Trộn Yến Béo - Ba Đình, Hà Nội",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "14:00",
+    "latitude": 21.04408671908259,
+    "longitude": 105.8419791432517,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "86 Cửa Bắc, Quán Thánh, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 99,
+    "name": "Bánh Rán Thiệu Huê - Nguyễn Quý Đức",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 20000,
+    "duration": 30,
+    "openingTime": "13:00",
+    "closingTime": "19:00",
+    "latitude": 20.99315049790111,
+    "longitude": 105.79817418177346,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "11 P. Nguyễn Quý Đức, Thanh Xuân Bắc, Thanh Xuân, Hà Nội"
+  },
+  {
+    "id": 100,
+    "name": "Kampong Chicken House - Cơm gà Hải Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 76000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.032343476016933,
+    "longitude": 105.78830371061031,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "105 D5C P.Trần Thái Tông, Dịch Vọng Hậu, Cầu Giấy, Hà Nội"
+  },
+  {
+    "id": 101,
+    "name": "Kampong Chicken House - Cơm gà Hải Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 76000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.030559164343572,
+    "longitude": 105.77464549526785,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "9 P. Nguyễn Hoàng, Mỹ Đình, Nam Từ Liêm, Hà Nội"
+  },
+  {
+    "id": 102,
+    "name": "Kampong Chicken House - Cơm gà Hải Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN6",
+    "zoneName": "Khu vực Hà Đông",
+    "estimatedCost": 76000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 20.985238356290893,
+    "longitude": 105.78572952410217,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "153 P. Nguyễn Văn Lộc, P. Mộ Lao, Hà Đông, Hà Nội"
+  },
+  {
+    "id": 103,
+    "name": "Kampong Chicken House - Cơm gà Hải Nam",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 76000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.03281037708138,
+    "longitude": 105.8089082664325,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "16 Đào Tấn, Cống Vị, Ba Đình, Hà Nội"
+  },
+  {
+    "id": 104,
+    "name": "Cơm gà Kampong",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 76000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.008010794648747,
+    "longitude": 105.83350577013019,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "12 Phạm Ngọc Thạch, Kiêm Liên, Đống Đa, Hà Nội"
+  },
+  {
+    "id": 105,
+    "name": "Phở Cuốn Hương Mai",
+    "city": "Ha Noi",
+    "zoneCode": "HN1",
+    "zoneName": "Trung tâm Hà Nội",
+    "estimatedCost": 80000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 21.010504352452696,
+    "longitude": 105.84954530941698,
+    "popularity": 0.68,
+    "tags": [
+      "food"
+    ],
+    "address": "19 P. Lê Đại Hành, Hai Bà Trưng, Hà Nội, Việt Nam"
+  }
+]

@@ -2,11 +2,12 @@ import React, { useEffect, useRef } from 'react';
 import L from 'leaflet';
 import '../../styles/leaflet.css';
 import { formatVND, formatDuration } from '../../data/mockData';
-import { ArrowRightLeft, Save } from 'lucide-react';
+import { ArrowRightLeft, BookOpen, Lightbulb, Save, Zap } from 'lucide-react';
 
 export default function PlannerResults({
   plan = null,
   isLoading = false,
+  aiMode = 'rag',
   onSavePlan = () => { },
   onOpenSwap = () => { },
   onSelectPlace = () => { }
@@ -172,7 +173,8 @@ export default function PlannerResults({
       'Lọc địa điểm',
       'Phân cụm Zone',
       'Tối ưu ngân sách',
-      'Hoàn thiện lịch trình'
+      ...(aiMode === 'rag' ? ['Tra cứu cẩm nang RAG'] : []),
+      ...(aiMode !== 'fast' ? ['Biên tập lời dẫn AI'] : ['Hoàn thiện lịch trình'])
     ];
 
     return (
@@ -204,17 +206,31 @@ export default function PlannerResults({
     );
   }
 
+  const strategyMeta = plan.strategyUsed === 'RAG_AUGMENTED'
+    ? { label: 'AI + Cẩm nang RAG', Icon: BookOpen, className: 'is-rag' }
+    : { label: 'Thuật toán thuần', Icon: Zap, className: 'is-fast' };
+  const StrategyIcon = strategyMeta.Icon;
+
   return (
     <section className="pres" id="pRes">
       {/* Plan Summary Banner */}
       <div className="banner">
-        <div>
+        <div style={{ flex: 1 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px', marginBottom: '6px' }}>
+            <span className={`gz-strategy-badge ${strategyMeta.className}`}>
+              <StrategyIcon size={13} strokeWidth={1.75} aria-hidden="true" />
+              {strategyMeta.label}
+            </span>
+          </div>
           <h3 style={{ margin: '0 0 6px', fontSize: '18px', fontWeight: 700 }}>
             {plan.name || 'Lịch trình du lịch đề xuất'}
           </h3>
-          <p style={{ margin: 0, fontSize: '13.5px', opacity: 0.9 }}>
+          <p style={{ margin: 0, fontSize: '13.5px', opacity: 0.9, fontVariantNumeric: 'tabular-nums' }}>
             {plan.days.length} ngày · Tổng vé: <b>{formatVND(plan.totalCost || 0)}</b>
           </p>
+          {plan.overallSummary && (
+            <p className="gz-overall-summary">{plan.overallSummary}</p>
+          )}
         </div>
 
         <button
@@ -255,6 +271,7 @@ export default function PlannerResults({
                         title={day.weather.advice || ''}
                       >
                         {day.weather.condition === 'RAINY' ? '🌧️ Mưa' : day.weather.condition === 'SUNNY' ? '☀️ Nắng' : '⛅ Mát'} {day.weather.tempMax}°C
+                        {day.weather.date ? ` · ${day.weather.date.split('-').reverse().slice(0, 2).join('/')}` : ''}
                       </span>
                     )}
                   </span>
@@ -287,6 +304,15 @@ export default function PlannerResults({
                           {place.travelTimeFromPrev > 0 && ` · Di chuyển ~${place.travelTimeFromPrev}p (${place.distanceFromPrevKm || 0} km)`}
                           {place.breakBeforeMin > 0 && ` · Nghỉ ngơi ${place.breakBeforeMin}p`}
                         </small>
+                        {place.aiDescription && (
+                          <p className="gz-act-ai-desc">{place.aiDescription}</p>
+                        )}
+                        {place.aiTravelTip && (
+                          <div className="gz-act-rag-tip">
+                            <Lightbulb size={14} strokeWidth={1.75} aria-hidden="true" />
+                            <span><strong>Cẩm nang bản địa:</strong> {place.aiTravelTip}</span>
+                          </div>
+                        )}
                       </div>
 
                       <button

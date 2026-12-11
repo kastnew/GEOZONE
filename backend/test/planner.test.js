@@ -200,7 +200,24 @@ async function runTests() {
     }
   ]);
   assert.equal(middaySchedule[0].activities[1].breakBeforeMin, 90, 'Phải chèn 90 phút (1h30p) nghỉ trưa khi đi xuyên qua 11:30-13:30');
-  console.log('✅ [8/8] Threshold CostScore (<= avg -> 1.0, > avg -> 0.0) & Nghỉ trưa 1h30p chính xác');
+
+  const foodLunchSchedule = scheduleTimeSlots([
+    {
+      dayNumber: 1,
+      zoneId: 1,
+      zoneName: 'Trung tâm',
+      places: [
+        { id: 401, name: 'Bảo tàng Sáng', zoneId: 1, duration: 205, openingTime: '08:00', closingTime: '17:00', latitude: 16.06, longitude: 108.22, tags: ['culture'] },
+        { id: 402, name: 'Quán Ăn Trưa', zoneId: 1, duration: 60, openingTime: '10:00', closingTime: '22:00', latitude: 16.0605, longitude: 108.2205, tags: ['food'] },
+        { id: 403, name: 'Điểm Tham Quan Chiều', zoneId: 1, duration: 90, openingTime: '08:00', closingTime: '17:30', latitude: 16.061, longitude: 108.221, tags: ['sightseeing'] }
+      ]
+    }
+  ]);
+  const lunchFoodAct = foodLunchSchedule[0].activities.find(a => a.placeId === 402);
+  const afternoonAct = foodLunchSchedule[0].activities.find(a => a.placeId === 403);
+  assert.equal(lunchFoodAct.breakBeforeMin, 0, 'Đến quán ăn trong khung 11:30-13:00 không bị chèn nghỉ trưa trước khi ăn');
+  assert.equal(afternoonAct.breakBeforeMin, 90, 'Sau khi ăn trưa tại quán food phải nghỉ trưa 90 phút rồi chiều mới đi tiếp');
+  console.log('✅ [8/8] Threshold CostScore (<= avg -> 1.0, > avg -> 0.0) & Nghỉ trưa 90p sau quán ăn trưa chính xác');
 
   // 9. Test WeatherService fallback an toàn (trong sandbox không có mạng)
   const weatherRes = await getWeatherForecast('Da Nang', 2);

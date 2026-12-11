@@ -1,5 +1,5 @@
 import { BaseAiNarrativeStrategy } from './ilpStrategy.js';
-import { getGenAIClient } from '../llmClient.js';
+import { generateJsonCompletion } from '../llmClient.js';
 import { STRICT_PLANNER_SYSTEM_PROMPT } from '../prompts/systemPrompts.js';
 import { buildDirectJsonPrompt } from '../prompts/narrativePrompt.js';
 import { validateAndMergeNarrative } from '../outputValidator.js';
@@ -8,10 +8,9 @@ import { logger } from '../../../utils/logger.js';
 
 /**
  * PHƯƠNG ÁN 1 (KHÔNG CÓ RAG):
- * - Đưa trực tiếp Draft JSON từ Backend vào LLM.
+ * - Đưa trực tiếp Draft JSON từ Backend vào DeepSeek LLM.
  * - Sử dụng System Prompt ràng buộc chống hallucination.
  * - LLM đóng vai trò thuần túy diễn đạt ngôn ngữ (Language Synthesizer).
- * - Ưu điểm: Tốc độ cao, không cần vector store, chi phí tối thiểu, không bịa đặt số liệu.
  */
 export class DirectJsonStrategy extends BaseAiNarrativeStrategy {
   constructor() {
@@ -19,24 +18,19 @@ export class DirectJsonStrategy extends BaseAiNarrativeStrategy {
   }
 
   async generateNarrative(draftDays, request, totalActualCost) {
-    logger.info('[AI Strategy] Đang thực thi Phương án 1: KHÔNG CÓ RAG (Direct JSON Synthesis)');
+    logger.info('[AI Strategy] Đang thực thi Phương án 1: KHÔNG CÓ RAG (DeepSeek Direct JSON)');
 
     const prompt = buildDirectJsonPrompt(draftDays, request.preferences);
-    const aiClient = getGenAIClient();
-
     let rawAiResponse = '';
+
     try {
-      const response = await aiClient.models.generateContent({
+      rawAiResponse = await generateJsonCompletion({
         model: ENV.LLM_MODEL,
-        contents: prompt,
-        config: {
-          systemInstruction: STRICT_PLANNER_SYSTEM_PROMPT,
-          responseMimeType: 'application/json'
-        }
+        systemPrompt: STRICT_PLANNER_SYSTEM_PROMPT,
+        userPrompt: prompt
       });
-      rawAiResponse = response.text || '{}';
     } catch (error) {
-      logger.error('[AI Strategy] Lỗi khi gọi Gemini API, sử dụng fallback template mặc định', error);
+      logger.error('[AI Strategy] Lỗi khi gọi DeepSeek API, sử dụng fallback template mặc định', error);
       rawAiResponse = JSON.stringify({
         overallSummary: `Hành trình du lịch ${request.city} ${request.days} ngày tối ưu hóa theo phân vùng địa lý.`,
         days: draftDays.map(d => ({
@@ -50,8 +44,17 @@ export class DirectJsonStrategy extends BaseAiNarrativeStrategy {
       });
     }
 
-    // Kiểm tra và ghép dữ liệu gốc từ DB đảm bảo an toàn tuyệt đối
     const finalDays = validateAndMergeNarrative(draftDays, rawAiResponse);
+
+    let overallSummary = `Chuyến đi ${request.city} được thiết kế tối ưu theo phân vùng địa lý và ngân sách của bạn.`;
+    try {
+      const parsed = JSON.parse(rawAiResponse.replace(/```json/g, '').replace(/```/g, '').trim());
+      if (parsed?.overallSummary) {
+        overallSummary = parsed.overallSummary;
+      }
+    } catch {
+      // Giữ fallback summary nếu JSON parse lỗi
+    }
 
     return {
       planId: `plan_${Date.now()}`,
@@ -60,7 +63,7 @@ export class DirectJsonStrategy extends BaseAiNarrativeStrategy {
       totalBudget: request.totalBudget,
       actualCost: totalActualCost,
       strategyUsed: this.strategyName,
-      overallSummary: `Chuyến đi ${request.city} được thiết kế tối ưu theo phân vùng địa lý và ngân sách của bạn.`,
+      overallSummary,
       days: finalDays
     };
   }

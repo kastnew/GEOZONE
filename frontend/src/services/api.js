@@ -546,10 +546,13 @@ export async function generateItineraryApi(payload) {
   const backendBody = {
     city: cityConfig.api || cityKey,
     days: Number(payload.days) || 2,
+    startDate: payload.startDate || undefined,
+    endDate: payload.endDate || undefined,
     totalBudget: Number(payload.budget ?? payload.totalBudget) || 1500000,
     preferences: payload.tags || payload.preferences || [],
     mustVisitIds: Array.isArray(payload.mustVisitIds) ? payload.mustVisitIds : [],
-    skipAi: true
+    skipAi: Boolean(payload.skipAi),
+    enableRag: Boolean(payload.enableRag)
   };
 
   const rawResult = await safeFetch(

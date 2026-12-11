@@ -12,7 +12,11 @@
     "latitude": 20.2506,
     "longitude": 105.9378,
     "popularity": 0.99,
-    "tags": ["nature", "culture", "sightseeing"],
+    "tags": [
+      "nature",
+      "culture",
+      "sightseeing"
+    ],
     "address": "Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -28,7 +32,10 @@
     "latitude": 20.287,
     "longitude": 105.906,
     "popularity": 0.93,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -44,7 +51,11 @@
     "latitude": 20.2272,
     "longitude": 105.9167,
     "popularity": 0.96,
-    "tags": ["adventure", "sightseeing", "nature"],
+    "tags": [
+      "adventure",
+      "sightseeing",
+      "nature"
+    ],
     "address": "Thôn Khê Đầu Hạ, Xã Ninh Xuân, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -60,7 +71,11 @@
     "latitude": 20.2398,
     "longitude": 105.9136,
     "popularity": 0.8,
-    "tags": ["nature", "culture", "sightseeing"],
+    "tags": [
+      "nature",
+      "culture",
+      "sightseeing"
+    ],
     "address": "Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -76,7 +91,10 @@
     "latitude": 20.2745,
     "longitude": 105.8653,
     "popularity": 0.95,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Xã Gia Sinh, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -92,7 +110,9 @@
     "latitude": 20.288,
     "longitude": 105.904,
     "popularity": 0.7,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Thôn Yên Thành, Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -108,7 +128,9 @@
     "latitude": 20.2872,
     "longitude": 105.9055,
     "popularity": 0.68,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -124,7 +146,10 @@
     "latitude": 20.248,
     "longitude": 105.939,
     "popularity": 0.75,
-    "tags": ["nature", "adventure"],
+    "tags": [
+      "nature",
+      "adventure"
+    ],
     "address": "Khu sinh thái Tràng An, Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -140,7 +165,9 @@
     "latitude": 20.247,
     "longitude": 105.914,
     "popularity": 0.78,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "Thôn Khê Thượng, Xã Ninh Xuân, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -156,7 +183,9 @@
     "latitude": 20.229,
     "longitude": 105.915,
     "popularity": 0.75,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "Núi Hang Cá, Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -172,7 +201,10 @@
     "latitude": 20.2152,
     "longitude": 105.935,
     "popularity": 0.97,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Văn Lâm, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -188,7 +220,11 @@
     "latitude": 20.2096,
     "longitude": 105.9247,
     "popularity": 0.92,
-    "tags": ["culture", "nature", "sightseeing"],
+    "tags": [
+      "culture",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Đam Khê Trong, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -204,7 +240,10 @@
     "latitude": 20.2268,
     "longitude": 105.9006,
     "popularity": 0.85,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Hải Nham, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -220,7 +259,10 @@
     "latitude": 20.338,
     "longitude": 105.75,
     "popularity": 0.72,
-    "tags": ["adventure", "nature"],
+    "tags": [
+      "adventure",
+      "nature"
+    ],
     "address": "Thôn Đậu, Xã Sơn Hà, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -236,7 +278,9 @@
     "latitude": 20.2159,
     "longitude": 105.925,
     "popularity": 0.7,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Thôn Văn Lâm, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -252,7 +296,10 @@
     "latitude": 20.2335,
     "longitude": 105.9215,
     "popularity": 0.8,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Đam Khê, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -268,7 +315,10 @@
     "latitude": 20.2248,
     "longitude": 105.9,
     "popularity": 0.7,
-    "tags": ["nature", "adventure"],
+    "tags": [
+      "nature",
+      "adventure"
+    ],
     "address": "Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -284,7 +334,11 @@
     "latitude": 20.2255,
     "longitude": 105.902,
     "popularity": 0.68,
-    "tags": ["adventure", "nature", "sightseeing"],
+    "tags": [
+      "adventure",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Hải Nham, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -300,7 +354,9 @@
     "latitude": 20.214,
     "longitude": 105.933,
     "popularity": 0.68,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Thôn Văn Lâm, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -316,7 +372,10 @@
     "latitude": 20.216,
     "longitude": 105.9345,
     "popularity": 0.75,
-    "tags": ["food", "nightlife"],
+    "tags": [
+      "food",
+      "nightlife"
+    ],
     "address": "Đường bến thuyền, Xã Ninh Hải, Huyện Hoa Lư, Tỉnh Ninh Bình"
   },
   {
@@ -332,7 +391,11 @@
     "latitude": 20.252,
     "longitude": 105.974,
     "popularity": 0.85,
-    "tags": ["nightlife", "sightseeing", "food"],
+    "tags": [
+      "nightlife",
+      "sightseeing",
+      "food"
+    ],
     "address": "Số 1 Trần Hưng Đạo, Phường Tân Thành, TP. Ninh Bình"
   },
   {
@@ -348,7 +411,11 @@
     "latitude": 20.2488,
     "longitude": 105.974,
     "popularity": 0.78,
-    "tags": ["culture", "sightseeing", "nature"],
+    "tags": [
+      "culture",
+      "sightseeing",
+      "nature"
+    ],
     "address": "Phường Thanh Bình, TP. Ninh Bình"
   },
   {
@@ -364,7 +431,9 @@
     "latitude": 20.256,
     "longitude": 105.977,
     "popularity": 0.65,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Đường Lê Đại Hành, Phường Thanh Bình, TP. Ninh Bình"
   },
   {
@@ -380,7 +449,10 @@
     "latitude": 20.248,
     "longitude": 105.971,
     "popularity": 0.75,
-    "tags": ["food", "culture"],
+    "tags": [
+      "food",
+      "culture"
+    ],
     "address": "Đường Vân Giang, Phường Vân Giang, TP. Ninh Bình"
   },
   {
@@ -396,7 +468,10 @@
     "latitude": 20.2476,
     "longitude": 105.9786,
     "popularity": 0.72,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Phường Tân Thành, TP. Ninh Bình"
   },
   {
@@ -412,7 +487,9 @@
     "latitude": 20.234,
     "longitude": 105.972,
     "popularity": 0.65,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Phường Ninh Khánh, TP. Ninh Bình"
   },
   {
@@ -428,7 +505,10 @@
     "latitude": 20.255,
     "longitude": 105.978,
     "popularity": 0.75,
-    "tags": ["nightlife", "food"],
+    "tags": [
+      "nightlife",
+      "food"
+    ],
     "address": "Đường Đào Duy Từ, Phường Đông Thành, TP. Ninh Bình"
   },
   {
@@ -444,7 +524,9 @@
     "latitude": 20.231,
     "longitude": 105.962,
     "popularity": 0.75,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "Số 29 Ngõ 458 Nguyễn Huệ, Phường Ninh Phong, TP. Ninh Bình"
   },
   {
@@ -460,7 +542,9 @@
     "latitude": 20.2565,
     "longitude": 105.97,
     "popularity": 0.72,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "Số 995 Trần Hưng Đạo, Phường Vân Giang, TP. Ninh Bình"
   },
   {
@@ -476,7 +560,9 @@
     "latitude": 20.254,
     "longitude": 105.976,
     "popularity": 0.7,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "Đường Trần Hưng Đạo, Phường Thanh Bình, TP. Ninh Bình"
   },
   {
@@ -492,7 +578,10 @@
     "latitude": 20.3333,
     "longitude": 105.595,
     "popularity": 0.93,
-    "tags": ["nature", "adventure"],
+    "tags": [
+      "nature",
+      "adventure"
+    ],
     "address": "Xã Cúc Phương, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -508,7 +597,11 @@
     "latitude": 20.32,
     "longitude": 105.613,
     "popularity": 0.8,
-    "tags": ["culture", "adventure", "nature"],
+    "tags": [
+      "culture",
+      "adventure",
+      "nature"
+    ],
     "address": "VQG Cúc Phương, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -524,7 +617,10 @@
     "latitude": 20.31,
     "longitude": 105.6,
     "popularity": 0.82,
-    "tags": ["adventure", "nature"],
+    "tags": [
+      "adventure",
+      "nature"
+    ],
     "address": "VQG Cúc Phương, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -540,7 +636,10 @@
     "latitude": 20.328,
     "longitude": 105.596,
     "popularity": 0.85,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Cổng VQG Cúc Phương, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -556,7 +655,10 @@
     "latitude": 20.367,
     "longitude": 105.857,
     "popularity": 0.88,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Xã Gia Vân, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -572,7 +674,10 @@
     "latitude": 20.278,
     "longitude": 105.87,
     "popularity": 0.7,
-    "tags": ["culture", "nature"],
+    "tags": [
+      "culture",
+      "nature"
+    ],
     "address": "Núi Đính, Xã Gia Sinh, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -588,7 +693,10 @@
     "latitude": 20.338,
     "longitude": 105.87,
     "popularity": 0.72,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Kênh Gà, Xã Gia Thịnh, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -604,7 +712,9 @@
     "latitude": 20.332,
     "longitude": 105.882,
     "popularity": 0.65,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Xã Gia Thắng, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -620,7 +730,10 @@
     "latitude": 20.37,
     "longitude": 105.73,
     "popularity": 0.66,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Xã Phú Lộc, Huyện Nho Quan, Tỉnh Ninh Bình"
   },
   {
@@ -636,7 +749,10 @@
     "latitude": 20.383,
     "longitude": 105.864,
     "popularity": 0.72,
-    "tags": ["culture", "nature"],
+    "tags": [
+      "culture",
+      "nature"
+    ],
     "address": "Xã Gia Thanh, Huyện Gia Viễn, Tỉnh Ninh Bình"
   },
   {
@@ -652,7 +768,10 @@
     "latitude": 20.0889,
     "longitude": 106.095,
     "popularity": 0.9,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Số 75 Phát Diệm Đông, Thị trấn Phát Diệm, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -668,7 +787,10 @@
     "latitude": 20.087,
     "longitude": 106.098,
     "popularity": 0.72,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Thị trấn Phát Diệm, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -684,7 +806,11 @@
     "latitude": 19.942,
     "longitude": 106.105,
     "popularity": 0.75,
-    "tags": ["beach", "nature", "adventure"],
+    "tags": [
+      "beach",
+      "nature",
+      "adventure"
+    ],
     "address": "Xã Kim Đông, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -700,7 +826,10 @@
     "latitude": 19.989,
     "longitude": 106.118,
     "popularity": 0.7,
-    "tags": ["beach", "nature"],
+    "tags": [
+      "beach",
+      "nature"
+    ],
     "address": "Thị trấn Bình Minh, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -716,7 +845,9 @@
     "latitude": 20.078,
     "longitude": 106.07,
     "popularity": 0.65,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Xã Quang Thiện, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -732,7 +863,9 @@
     "latitude": 20.072,
     "longitude": 106.088,
     "popularity": 0.68,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Xã Quang Thiện, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -748,7 +881,10 @@
     "latitude": 20.003,
     "longitude": 106.065,
     "popularity": 0.65,
-    "tags": ["culture", "food"],
+    "tags": [
+      "culture",
+      "food"
+    ],
     "address": "Xã Lai Thành, Huyện Kim Sơn, Tỉnh Ninh Bình"
   },
   {
@@ -764,7 +900,10 @@
     "latitude": 20.115,
     "longitude": 105.925,
     "popularity": 0.65,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Xã Yên Thắng, Huyện Yên Mô, Tỉnh Ninh Bình"
   },
   {
@@ -780,7 +919,11 @@
     "latitude": 20.12,
     "longitude": 105.955,
     "popularity": 0.65,
-    "tags": ["adventure", "nature", "culture"],
+    "tags": [
+      "adventure",
+      "nature",
+      "culture"
+    ],
     "address": "Xã Yên Đồng, Huyện Yên Mô, Tỉnh Ninh Bình"
   },
   {
@@ -796,7 +939,226 @@
     "latitude": 20.05,
     "longitude": 106.02,
     "popularity": 0.7,
-    "tags": ["food", "beach"],
+    "tags": [
+      "food",
+      "beach"
+    ],
     "address": "Xã Kim Chính, Huyện Kim Sơn, Tỉnh Ninh Bình"
+  },
+  {
+    "id": 51,
+    "name": "Nhà hàng Đức Dê",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 200000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:30",
+    "latitude": 20.234230348305836,
+    "longitude": 105.96806099524694,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "Số 29, ngõ 458 Nguyễn Huệ, Nam Bình, Ninh Bình"
+  },
+  {
+    "id": 52,
+    "name": "Nhà hàng Hoàng Giang",
+    "city": "NinhBinh",
+    "zoneCode": "Z2",
+    "zoneName": "Tam Cốc – Bích Động & Thung Nham",
+    "estimatedCost": 250000,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "23:30",
+    "latitude": 20.210976228989473,
+    "longitude": 105.9581850500936,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "Phường, Tổ dân phố Đồi Cao 2, Yên Thắng, Ninh Bình"
+  },
+  {
+    "id": 53,
+    "name": "Đức Trọc Quán",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 21000,
+    "duration": 30,
+    "openingTime": "14:30",
+    "closingTime": "20:00",
+    "latitude": 20.288349571664664,
+    "longitude": 105.97739390637396,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "52 Hoàng Hoa Thám, Phường Thanh Bình, TP Ninh Bình (có thể tìm Google Map: Đức Trọc Ninh Bình)"
+  },
+  {
+    "id": 54,
+    "name": "Nhà hàng Thăng Long",
+    "city": "NinhBinh",
+    "zoneCode": "Z1",
+    "zoneName": "Tràng An & Cố Đô Hoa Lư",
+    "estimatedCost": 275000,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "22:30",
+    "latitude": 20.318492561369137,
+    "longitude": 105.88944243292111,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "Tràng An, Trường Yên, Hoa Lư, Ninh Bình"
+  },
+  {
+    "id": 55,
+    "name": "Nhà hàng Ba Cửa",
+    "city": "NinhBinh",
+    "zoneCode": "Z1",
+    "zoneName": "Tràng An & Cố Đô Hoa Lư",
+    "estimatedCost": 325000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "20:00",
+    "latitude": 20.270882239551646,
+    "longitude": 105.91370860874045,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "Thôn Tràng An, Trường Yên, Hoa Lư, Ninh Bình"
+  },
+  {
+    "id": 56,
+    "name": "Miến lươn bà Phấn",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 32500,
+    "duration": 30,
+    "openingTime": "05:00",
+    "closingTime": "20:00",
+    "latitude": 20.254412663088452,
+    "longitude": 105.97322130874093,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "995, 997, 999 Trần Hưng Đạo, Thành phố Ninh Bình"
+  },
+  {
+    "id": 57,
+    "name": "Bún chả quạt Tình Mai",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "05:00",
+    "closingTime": "10:00",
+    "latitude": 20.259071196517418,
+    "longitude": 105.97500010259742,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "Số 7 Phạm Hồng Thái – Số 3 Vân Giang, Ninh Bình"
+  },
+  {
+    "id": 58,
+    "name": "Bún mọc Tố Như",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 30000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "14:00",
+    "latitude": 20.267927867590455,
+    "longitude": 105.97461899402283,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "ngõ 74 đường Đinh Tiên Hoàng, Hoa Lư, Ninh Bình"
+  },
+  {
+    "id": 59,
+    "name": "Nhà hàng Bình Dũng “Chim to dần”",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 300000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 20.234082016244717,
+    "longitude": 105.97004811058972,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "Ngõ 668 Ngô Gia Tự, Phố Đoàn Kết, Ninh Bình"
+  },
+  {
+    "id": 60,
+    "name": "Kem xôi Thanh Hằng",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 22500,
+    "duration": 30,
+    "openingTime": "00:00",
+    "closingTime": "23:59",
+    "latitude": 20.26438534841872,
+    "longitude": 105.97497889070715,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "36 Cù Chính Lan, Hoa Lư, Ninh Bình"
+  },
+  {
+    "id": 61,
+    "name": "Thạch dừa Nguyễn Công Trứ",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 47500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "21:00",
+    "latitude": 20.24603677486949,
+    "longitude": 105.98940839524761,
+    "popularity": 0.99,
+    "tags": [
+      "food"
+    ],
+    "address": "690 Nguyễn Công Trứ, Bích Đà, Ninh Bình"
+  },
+  {
+    "id": 62,
+    "name": "Chè 17 Phố Vịt",
+    "city": "NinhBinh",
+    "zoneCode": "Z3",
+    "zoneName": "Trung Tâm Thành Phố Ninh Bình",
+    "estimatedCost": 16000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 20.259248067152146,
+    "longitude": 105.97570891059021,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "17 Đinh Tiên Hoàng, phường Đông Thành, Ninh Bình"
   }
 ]

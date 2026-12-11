@@ -1,0 +1,1084 @@
+[
+    {
+        "id": 1,
+        "name": "Dinh Độc Lập",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 65000,
+        "duration": 90,
+        "openingTime": "07:00",
+        "closingTime": "18:30",
+        "latitude": 10.777,
+        "longitude": 106.6953,
+        "popularity": 0.98,
+        "tags": [
+            "culture"
+        ],
+        "address": "Nam Kỳ Khởi Nghĩa, Bến Thành, Quận 1, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 2,
+        "name": "Nhà thờ Đức Bà Sài Gòn",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "20:00",
+        "latitude": 10.779954121448398, 
+        "longitude": 106.69897597972768,
+        "popularity": 0.97,
+        "tags": [
+            "culture"
+        ],
+        "address": "01 Công xã Paris, Bến Nghé, Quận 1, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 3,
+        "name": "Bưu điện Trung tâm Sài Gòn",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "07:30",
+        "closingTime": "18:00",
+        "latitude": 10.78,
+        "longitude": 106.7,
+        "popularity": 0.96,
+        "tags": [
+            "culture"
+        ],
+        "address": "02 Công xã Paris, Bến Nghé, Quận 1, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 4,
+        "name": "Phố đi bộ Nguyễn Huệ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 0,
+        "duration": 90,
+        "openingTime": "00:00",
+        "closingTime": "23:59",
+        "latitude": 10.7745,
+        "longitude": 106.7035,
+        "popularity": 0.98,
+        "tags": [
+            "nightlife",
+            "culture"
+        ],
+        "address": "Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 5,
+        "name": "Chợ Bến Thành",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 150000,
+        "duration": 90,
+        "openingTime": "06:00",
+        "closingTime": "22:00",
+        "latitude": 10.7725,
+        "longitude": 106.698,
+        "popularity": 0.97,
+        "tags": [
+            "food",
+            "culture",
+            "nightlife"
+        ],
+        "address": "Bến Thành, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 6,
+        "name": "Nhà hát Thành phố Hồ Chí Minh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "08:00",
+        "closingTime": "22:00",
+        "latitude": 10.7766,
+        "longitude": 106.7032,
+        "popularity": 0.94,
+        "tags": [
+            "culture",
+            "nightlife"
+        ],
+        "address": "07 Công trường Lam Sơn, Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 7,
+        "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 30000,
+        "duration": 90,
+        "openingTime": "08:00",
+        "closingTime": "17:00",
+        "latitude": 10.77020014572301, 
+        "longitude": 106.69914109322099,
+        "popularity": 0.92,
+        "tags": [
+            "culture"
+        ],
+        "address": "97 Phó Đức Chính, Bến Thành, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 8,
+        "name": "Bảo tàng Lịch sử Thành phố Hồ Chí Minh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 70000,
+        "duration": 75,
+        "openingTime": "08:00",
+        "closingTime": "17:00",
+        "latitude": 10.788,
+        "longitude": 106.7047,
+        "popularity": 0.89,
+        "tags": [
+            "culture"
+        ],
+        "address": "2 Nguyễn Bỉnh Khiêm, Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 9,
+        "name": "Thảo Cầm Viên Sài Gòn",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 60000,
+        "duration": 150,
+        "openingTime": "07:00",
+        "closingTime": "17:30",
+        "latitude": 10.7875,
+        "longitude": 106.7052,
+        "popularity": 0.94,
+        "tags": [
+            "nature",
+            "adventure"
+        ],
+        "address": "2 Nguyễn Bỉnh Khiêm, Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 10,
+        "name": "Phố Tây Bùi Viện",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 200000,
+        "duration": 120,
+        "openingTime": "18:00",
+        "closingTime": "02:00",
+        "latitude": 10.7674,
+        "longitude": 106.6939,
+        "popularity": 0.95,
+        "tags": [
+            "nightlife",
+            "food"
+        ],
+        "address": "Đường Bùi Viện, Phạm Ngũ Lão, Quận 1, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 11,
+        "name": "Bến Bạch Đằng & Saigon Waterbus",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 30000,
+        "duration": 75,
+        "openingTime": "06:30",
+        "closingTime": "22:30",
+        "latitude": 10.7731,
+        "longitude": 106.7068,
+        "popularity": 0.93,
+        "tags": [
+            "nature",
+            "nightlife"
+        ],
+        "address": "10B Tôn Đức Thắng, Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 12,
+        "name": "Đường Sách Nguyễn Văn Bình",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM1",
+        "zoneName": "Quận 1",
+        "estimatedCost": 50000,
+        "duration": 60,
+        "openingTime": "08:00",
+        "closingTime": "21:30",
+        "latitude": 10.7805,
+        "longitude": 106.6997,
+        "popularity": 0.91,
+        "tags": [
+            "culture"
+        ],
+        "address": "Đ. Nguyễn Văn Bình, Sài Gòn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 13,
+        "name": "Bảo tàng Chứng tích Chiến tranh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 40000,
+        "duration": 120,
+        "openingTime": "07:30",
+        "closingTime": "17:30",
+        "latitude": 10.7795,
+        "longitude": 106.6921,
+        "popularity": 0.97,
+        "tags": [
+            "culture"
+        ],
+        "address": "28 Võ Văn Tần, Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 14,
+        "name": "Hồ Con Rùa (Công trường Quốc tế)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 50000,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "23:30",
+        "latitude": 10.7827,
+        "longitude": 106.6959,
+        "popularity": 0.95,
+        "tags": [
+            "food",
+            "nightlife",
+            "culture"
+        ],
+        "address": "Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 15,
+        "name": "Nhà thờ Tân Định",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "08:00",
+        "closingTime": "17:00",
+        "latitude": 10.789,
+        "longitude": 106.6908,
+        "popularity": 0.95,
+        "tags": [
+            "culture"
+        ],
+        "address": "289 Hai Bà Trưng, Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 16,
+        "name": "Chùa Vĩnh Nghiêm",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "19:30",
+        "latitude": 10.7918,
+        "longitude": 106.6836,
+        "popularity": 0.9,
+        "tags": [
+            "culture"
+        ],
+        "address": "339 Nam Kỳ Khởi Nghĩa, Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 17,
+        "name": "Chùa Xá Lợi",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:00",
+        "closingTime": "19:00",
+        "latitude": 10.7758,
+        "longitude": 106.6852,
+        "popularity": 0.87,
+        "tags": [
+            "culture"
+        ],
+        "address": "89 Bà Huyện Thanh Quan, Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 18,
+        "name": "Phố ẩm thực Nguyễn Thượng Hiền",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 80000,
+        "duration": 75,
+        "openingTime": "15:00",
+        "closingTime": "22:30",
+        "latitude": 10.7734,
+        "longitude": 106.6834,
+        "popularity": 0.92,
+        "tags": [
+            "food",
+            "nightlife"
+        ],
+        "address": "424/96A Nguyễn Thượng Hiền, khu phố 6, Bàn Cờ, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 19,
+        "name": "Bánh xèo 46A Đinh Công Tráng",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 120000,
+        "duration": 60,
+        "openingTime": "10:00",
+        "closingTime": "21:00",
+        "latitude": 10.7896,
+        "longitude": 106.6901,
+        "popularity": 0.91,
+        "tags": [
+            "food"
+        ],
+        "address": "46A Đinh Công Tráng, Tân Định, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 20,
+        "name": "Chợ Bàn Cờ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 85000,
+        "duration": 75,
+        "openingTime": "06:30",
+        "closingTime": "21:30",
+        "latitude": 10.768650008352324, 
+        "longitude": 106.68041109796377,
+        "popularity": 0.88,
+        "tags": [
+            "food",
+            "culture"
+        ],
+        "address": "3 Bàn Cờ, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 21,
+        "name": "Phở Hòa Pasteur",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 95000,
+        "duration": 45,
+        "openingTime": "06:00",
+        "closingTime": "22:30",
+        "latitude": 10.7867,
+        "longitude": 106.6894,
+        "popularity": 0.93,
+        "tags": [
+            "food"
+        ],
+        "address": "260C Pasteur, Phường Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 22,
+        "name": "Bảo tàng Phụ nữ Nam Bộ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "07:30",
+        "closingTime": "17:00",
+        "latitude": 10.7852,
+        "longitude": 106.6879,
+        "popularity": 0.84,
+        "tags": [
+            "culture"
+        ],
+        "address": "202 Võ Thị Sáu, Xuân Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 23,
+        "name": "Bờ kè Hoàng Sa, quận Bình Thạnh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 70000,
+        "duration": 75,
+        "openingTime": "06:00",
+        "closingTime": "23:00",
+        "latitude": 10.794560218429574, 
+        "longitude": 106.70289405593712,
+        "popularity": 0.89,
+        "tags": [
+            "nature",
+            "food",
+            "nightlife"
+        ],
+        "address": "Gia Định, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 24,
+        "name": "Công viên Tao Đàn",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM2",
+        "zoneName": "Quận 3",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "05:30",
+        "closingTime": "22:00",
+        "latitude": 10.7747,
+        "longitude": 106.6928,
+        "popularity": 0.9,
+        "tags": [
+            "nature",
+            "culture"
+        ],
+        "address": "Bến Thành, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 25,
+        "name": "Chùa Bà Thiên Hậu (Hội quán Tuệ Thành)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "17:30",
+        "latitude": 10.7532,
+        "longitude": 106.6612,
+        "popularity": 0.96,
+        "tags": [
+            "culture"
+        ],
+        "address": "710 Nguyễn Trãi, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 26,
+        "name": "Hội Quán Nghĩa An",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:30",
+        "closingTime": "17:00",
+        "latitude": 10.7524,
+        "longitude": 106.6638,
+        "popularity": 0.91,
+        "tags": [
+            "culture"
+        ],
+        "address": "678 Nguyễn Trãi, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 27,
+        "name": "Hội quán Ôn Lăng - Chùa quan âm",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:00",
+        "closingTime": "17:30",
+        "latitude": 10.7537,
+        "longitude": 106.6645,
+        "popularity": 0.89,
+        "tags": [
+            "culture"
+        ],
+        "address": "12 Đ. Lão Tử, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 28,
+        "name": "Chợ Bình Tây",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 100000,
+        "duration": 90,
+        "openingTime": "06:00",
+        "closingTime": "19:00",
+        "latitude": 10.7495,
+        "longitude": 106.6512,
+        "popularity": 0.95,
+        "tags": [
+            "culture",
+            "food"
+        ],
+        "address": "57A Tháp Mười, Bình Tây, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 29,
+        "name": "Phố lồng đèn Lương Nhữ Học",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "08:00",
+        "closingTime": "22:00",
+        "latitude": 10.7518,
+        "longitude": 106.6625,
+        "popularity": 0.93,
+        "tags": [
+            "culture",
+            "nightlife"
+        ],
+        "address": "Đ. Lương Nhữ Học, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 30,
+        "name": "Phố Đông y Hải Thượng Lãn Ông",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 50000,
+        "duration": 45,
+        "openingTime": "07:30",
+        "closingTime": "18:30",
+        "latitude": 10.7511,
+        "longitude": 106.6594,
+        "popularity": 0.86,
+        "tags": [
+            "culture"
+        ],
+        "address": "Hải Thượng Lãn Ông, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 31,
+        "name": "Hẻm ẩm thực người Hoa Hà Tôn Quyền",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 90000,
+        "duration": 60,
+        "openingTime": "14:00",
+        "closingTime": "23:30",
+        "latitude": 10.7574,
+        "longitude": 106.6562,
+        "popularity": 0.94,
+        "tags": [
+            "food",
+            "nightlife"
+        ],
+        "address": "Đường Hà Tôn Quyền, Phường 4, Quận 5, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 32,
+        "name": "Chè Hà Ký",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 45000,
+        "duration": 45,
+        "openingTime": "10:00",
+        "closingTime": "22:30",
+        "latitude": 10.7529,
+        "longitude": 106.6641,
+        "popularity": 0.9,
+        "tags": [
+            "food"
+        ],
+        "address": "138 Đ. Châu Văn Liêm, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 33,
+        "name": "Nhà thờ Cha Tam (Nhà thờ Phanxicô Xaviê)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 30,
+        "openingTime": "17:30",
+        "closingTime": "18:00",
+        "latitude": 11.191736874840467, 
+        "longitude": 106.66187020314784,
+        "popularity": 0.87,
+        "tags": [
+            "culture"
+        ],
+        "address": "25 Đ. Học Lạc, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 34,
+        "name": "Chợ An Đông",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 120000,
+        "duration": 75,
+        "openingTime": "07:00",
+        "closingTime": "18:30",
+        "latitude": 10.7578,
+        "longitude": 106.6721,
+        "popularity": 0.88,
+        "tags": [
+            "food",
+            "culture"
+        ],
+        "address": "34-36 An Dương Vương, An Đông, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 35,
+        "name": "Dimsum Tiến Phát",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 150000,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "12:30",
+        "latitude": 10.7556,
+        "longitude": 106.6675,
+        "popularity": 0.91,
+        "tags": [
+            "food"
+        ],
+        "address": "18 Đ. Ký Hoà, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 36,
+        "name": "Hội quán Quỳnh Phủ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM3",
+        "zoneName": "Quận 5",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:30",
+        "closingTime": "17:00",
+        "latitude": 10.752648558145419, 
+        "longitude": 106.66317755089243,
+        "popularity": 0.85,
+        "tags": [
+            "culture"
+        ],
+        "address": "276 Trần Hưng Đạo, Chợ Lớn, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 37,
+        "name": "Khu Du lịch Văn hóa Suối Tiên",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 150000,
+        "duration": 210,
+        "openingTime": "08:00",
+        "closingTime": "17:00",
+        "latitude": 10.8658,
+        "longitude": 106.8034,
+        "popularity": 0.94,
+        "tags": [
+            "adventure",
+            "culture"
+        ],
+        "address": "120 Song Hành Xa Lộ Hà Nội, Tăng Nhơn Phú, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 38,
+        "name": "Công viên Bờ sông Sài Gòn",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 0,
+        "duration": 90,
+        "openingTime": "05:30",
+        "closingTime": "23:00",
+        "latitude": 10.7742,
+        "longitude": 106.7115,
+        "popularity": 0.95,
+        "tags": [
+            "nature",
+            "nightlife"
+        ],
+        "address": "An Khánh, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 39,
+        "name": "Chùa Bửu Long",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 0,
+        "duration": 75,
+        "openingTime": "07:00",
+        "closingTime": "17:00",
+        "latitude": 10.8872,
+        "longitude": 106.8378,
+        "popularity": 0.95,
+        "tags": [
+            "culture",
+            "nature"
+        ],
+        "address": "81 Nguyễn Xiển, Long Bình, Phường Thủ Đức, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 40,
+        "name": "Khu đô thị Vạn Phúc",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 150000,
+        "duration": 120,
+        "openingTime": "07:00",
+        "closingTime": "22:00",
+        "latitude": 10.8442,
+        "longitude": 106.7124,
+        "popularity": 0.91,
+        "tags": [
+            "nightlife",
+            "nature"
+        ],
+        "address": "375 Quốc lộ 13, Hiệp Bình Phước, Phường Thủ Đức, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 41,
+        "name": "Đền tưởng niệm các Vua Hùng",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 0,
+        "duration": 75,
+        "openingTime": "07:30",
+        "closingTime": "17:00",
+        "latitude": 10.8768,
+        "longitude": 106.8264,
+        "popularity": 0.87,
+        "tags": [
+            "culture",
+            "nature"
+        ],
+        "address": "Đường Nguyễn Xiển, Long Bình, Phường Thủ Đức, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 42,
+        "name": "Bảo tàng Áo Dài",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 100000,
+        "duration": 90,
+        "openingTime": "08:30",
+        "closingTime": "17:30",
+        "latitude": 10.8058,
+        "longitude": 106.8512,
+        "popularity": 0.89,
+        "tags": [
+            "culture",
+            "nature"
+        ],
+        "address": "206/19/30 Long Thuận, Long Phước, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 44,
+        "name": "Chùa Bà Châu Đốc 3 (Chùa Phước Long)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 30000,
+        "duration": 75,
+        "openingTime": "06:30",
+        "closingTime": "17:00",
+        "latitude": 10.8794,
+        "longitude": 106.8442,
+        "popularity": 0.88,
+        "tags": [
+            "culture",
+            "nature"
+        ],
+        "address": "Số 0/2 ấp Cù Lao, Long Bình, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 46,
+        "name": "Công viên Vinhomes Grand Park (Công viên Ánh Sáng)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 0,
+        "duration": 120,
+        "openingTime": "06:00",
+        "closingTime": "22:00",
+        "latitude": 10.840677575146769, 
+        "longitude": 106.84437553740008,
+        "popularity": 0.92,
+        "tags": [
+            "nature",
+            "nightlife"
+        ],
+        "address": "Đ. T2, Long Bình, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 47,
+        "name": "Làng Đại học Thủ Đức (Hồ Đá)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 40000,
+        "duration": 90,
+        "openingTime": "06:00",
+        "closingTime": "22:00",
+        "latitude": 10.8752,
+        "longitude": 106.8015,
+        "popularity": 0.85,
+        "tags": [
+            "nature",
+            "food"
+        ],
+        "address": "Hồ Đá, Đông Hòa, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 48,
+        "name": "Chợ đêm Hồ Thị Kỷ - Thủ Đức",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM4",
+        "zoneName": "Phường Thủ Đức",
+        "estimatedCost": 80000,
+        "duration": 75,
+        "openingTime": "18:30",
+        "closingTime": "23:59",
+        "latitude": 10.766601419257205, 
+        "longitude": 106.67602472975194,
+        "popularity": 0.87,
+        "tags": [
+            "food",
+            "nightlife"
+        ],
+        "address": "1/3d bis Tổ 61 Khu phố 4, Vườn Lài, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 49,
+        "name": "Địa Đạo Củ Chi - Bến Dược",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 70000,
+        "duration": 180,
+        "openingTime": "07:00",
+        "closingTime": "17:00",
+        "latitude": 11.1436,
+        "longitude": 106.4628,
+        "popularity": 0.98,
+        "tags": [
+            "culture",
+            "adventure"
+        ],
+        "address": "Phú Hiệp, An Nhơn Tây, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 50,
+        "name": "Địa đạo Bến Đình Củ Chi",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 35000,
+        "duration": 150,
+        "openingTime": "07:00",
+        "closingTime": "17:00",
+        "latitude": 11.0592,
+        "longitude": 106.5194,
+        "popularity": 0.92,
+        "tags": [
+            "culture",
+            "adventure"
+        ],
+        "address": "Nhuận Đức, Củ Chi, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 51,
+        "name": "Khu dự trữ sinh quyển Rừng ngập mặn Cần Giờ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 70000,
+        "duration": 180,
+        "openingTime": "07:00",
+        "closingTime": "17:00",
+        "latitude": 10.312090414766304, 
+        "longitude": 106.74166464441566,
+        "popularity": 0.87,
+        "tags": [
+            "nature",
+            "adventure"
+        ],
+        "address": "Rừng Sác, Long Hòa, Cần Giờ, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 52,
+        "name": "Khu du lịch sinh thái Vàm Sát (Cần Giờ)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 150000,
+        "duration": 180,
+        "openingTime": "07:30",
+        "closingTime": "17:00",
+        "latitude": 10.489788329836266, 
+        "longitude": 106.79562750486139,
+        "popularity": 0.78,
+        "tags": [
+            "nature",
+            "adventure"
+        ],
+        "address": "15A Group, An Thới Đông, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 53,
+        "name": "Biển Cần Giờ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 0,
+        "duration": 120,
+        "openingTime": "06:00",
+        "closingTime": "18:30",
+        "latitude": 10.388254186529654, 
+        "longitude": 106.925893298013,
+        "popularity": 0.78,
+        "tags": [
+            "beach",
+            "nature"
+        ],
+        "address": "Thạnh Thới, Long Hòa, Cần Giờ, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 54,
+        "name": "Chợ hải sản Hàng Dương",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 200000,
+        "duration": 90,
+        "openingTime": "06:00",
+        "closingTime": "19:30",
+        "latitude": 10.387097944035778, 
+        "longitude": 106.91937804109375,
+        "popularity": 0.92,
+        "tags": [
+            "food",
+            "beach"
+        ],
+        "address": "Thạnh Thới, Cần Giờ, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 55,
+        "name": "Đảo Thạnh An",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 50000,
+        "duration": 240,
+        "openingTime": "06:30",
+        "closingTime": "17:00",
+        "latitude": 10.5064,
+        "longitude": 106.9712,
+        "popularity": 0.91,
+        "tags": [
+            "nature",
+            "food",
+            "adventure"
+        ],
+        "address": "Xã đảo Thạnh An, Cần Giờ, TP. Hồ Chí Minh"
+    },
+    {
+        "id": 56,
+        "name": "Lăng Ông Thủy Tướng Cần Giờ",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:30",
+        "closingTime": "17:30",
+        "latitude": 10.4125,
+        "longitude": 106.9688,
+        "popularity": 0.83,
+        "tags": [
+            "culture"
+        ],
+        "address": "Duyên Hải, Cần Giờ, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 57,
+        "name": "Tu viện Khánh An (Quận 12)",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:30",
+        "closingTime": "18:00",
+        "latitude": 10.8615,
+        "longitude": 106.7042,
+        "popularity": 0.91,
+        "tags": [
+            "culture"
+        ],
+        "address": "1055, 3D Võ Thị Thừa, P, An Phú Đông, Hồ Chí Minh, Việt Nam"
+    },
+    {
+        "id": 58,
+        "name": "Khu du lịch Sinh thái Bò Cạp Vàng",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 150000,
+        "duration": 150,
+        "openingTime": "08:00",
+        "closingTime": "21:00",
+        "latitude": 10.658811714166905, 
+        "longitude": 106.85616299506907,
+        "popularity": 0.86,
+        "tags": [
+            "nature",
+            "food"
+        ],
+        "address": "số 203 Ấp 3, Đại Phước, Đồng Nai"
+    },
+    {
+        "id": 59,
+        "name": "Chùa Pháp Minh",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 50000,
+        "duration": 90,
+        "openingTime": "07:30",
+        "closingTime": "17:00",
+        "latitude": 10.865879814032233, 
+        "longitude": 106.46136973796294,
+        "popularity": 0.92,
+        "tags": [
+            "nature",
+            "culture"
+        ],
+        "address": "Ấp Giồng Lớn, Mỹ Hạnh, Tây Ninh, Việt Nam"
+    },
+    {
+        "id": 60,
+        "name": "Quán Bò Tơ Xuân Đào",
+        "city": "Ho Chi Minh",
+        "zoneCode": "HCM5",
+        "zoneName": "Ngoại ô TP. HCM",
+        "estimatedCost": 220000,
+        "duration": 75,
+        "openingTime": "09:00",
+        "closingTime": "21:30",
+        "latitude": 10.966903414327536, 
+        "longitude": 106.4930349778807,
+        "popularity": 0.9,
+        "tags": [
+            "food"
+        ],
+        "address": "8 Nguyễn Giao, Khu Phố 2, Tân An Hội, Hồ Chí Minh, Việt Nam"
+    }
+]

@@ -27,9 +27,22 @@ export class PlanController {
    */
   async generateItinerary(req, res, next) {
     try {
+      const startDate = req.body.startDate || null;
+      const endDate = req.body.endDate || null;
+      let computedDays = Number(req.body.days) || 2;
+      if (startDate && endDate) {
+        const s = new Date(startDate);
+        const e = new Date(endDate);
+        if (!Number.isNaN(s.getTime()) && !Number.isNaN(e.getTime()) && e >= s) {
+          computedDays = Math.max(1, Math.min(Math.round((e - s) / (1000 * 60 * 60 * 24)) + 1, 14));
+        }
+      }
+
       const tripRequest = {
         city: req.body.city || 'Da Nang',
-        days: Number(req.body.days) || 2,
+        days: computedDays,
+        startDate,
+        endDate,
         totalBudget: Number(req.body.totalBudget) || 1500000,
         preferences: req.body.preferences || ['food', 'beach', 'culture'],
         startTime: req.body.startTime || '08:00',
@@ -39,10 +52,15 @@ export class PlanController {
         mustVisitIds: Array.isArray(req.body.mustVisitIds) ? req.body.mustVisitIds.map(Number).filter(Number.isFinite) : []
       };
 
-      logger.info(`[PlanController] Bắt đầu lập lịch cho: ${tripRequest.city}, ${tripRequest.days} ngày, RAG: ${tripRequest.enableRag}`);
+      logger.info(`[PlanController] Bắt đầu lập lịch cho: ${tripRequest.city}, ${tripRequest.days} ngày (${startDate || 'hôm nay'} -> ${endDate || '...'}), RAG: ${tripRequest.enableRag}`);
 
-      // Bước 0: Lấy dự báo thời tiết theo số ngày đi (có fallback an toàn nếu mất mạng)
-      const dailyWeather = await getWeatherForecast(tripRequest.city, tripRequest.days);
+      // Bước 0: Lấy dự báo thời tiết đúng theo startDate -> endDate
+      const dailyWeather = await getWeatherForecast(
+        tripRequest.city,
+        tripRequest.days,
+        tripRequest.startDate,
+        tripRequest.endDate
+      );
 
       // Bước 1: Lọc ứng viên
       const candidates = await filterCandidatePlaces(tripRequest);

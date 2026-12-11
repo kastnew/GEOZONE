@@ -44,9 +44,9 @@ function calculateTimeWindowPenalty(place, arrivalMins) {
   const isFood = tags.includes('food');
   const isNightlife = tags.includes('nightlife');
 
-  // Ăn uống lý tưởng vào Trưa (11:00 - 13:30) hoặc Tối (17:30 - 20:30)
+  // Ăn uống lý tưởng vào Trưa (11:30 - 13:00) hoặc Tối (17:30 - 20:30)
   if (isFood) {
-    const inLunch = arrivalMins >= 11 * 60 && arrivalMins <= 13 * 60 + 30;
+    const inLunch = arrivalMins >= 11 * 60 + 30 && arrivalMins <= 13 * 60;
     const inDinner = arrivalMins >= 17 * 60 + 30 && arrivalMins <= 20 * 60 + 30;
     if (inLunch || inDinner) {
       penalty -= 3.0; // Thưởng vì khớp đúng bữa ăn
@@ -68,20 +68,49 @@ function calculateTimeWindowPenalty(place, arrivalMins) {
 }
 
 /**
- * Chèn thời gian nghỉ trưa (+90p / 1h30p bắt buộc để ngủ nghỉ) và nghỉ/ăn tối (+90p / 1h30p):
- * - Nghỉ trưa: Ngay sau khi địa điểm cuối cùng của buổi sáng kết thúc (<= 12:30),
- *   luôn chèn khoảng trống 90 phút nghỉ trưa (kể cả khi điểm sáng/chiều là quán ăn).
+ * Chèn thời gian nghỉ trưa (+90p / 1h30p) và nghỉ/ăn tối (+90p / 1h30p):
+ * - Nếu khung giờ 11:30 - 13:00 đến địa điểm có tag `food`: đi ăn trước (không nghỉ trước quán ăn),
+ *   sau khi kết thúc thời gian ở quán ăn đó mới chèn 90 phút nghỉ trưa rồi chiều đi tiếp.
+ * - Nếu không có quán ăn trưa: chèn 90 phút nghỉ trưa khi điểm sáng kết thúc trong khung trưa hoặc lấn quá 12:30.
  * - Nghỉ tối: Chèn 90 phút nghỉ ăn tối khi chuyển sang ca tối (17:00 - 19:00) nếu điểm tiếp theo không phải quán ăn.
  */
-function applyMealBreak(prevFinishMins, travelMins, candidate, hasLunchBreak, hasDinnerBreak) {
+function applyMealBreak(
+  prevFinishMins,
+  travelMins,
+  candidate,
+  hasLunchBreak,
+  hasDinnerBreak,
+  pendingLunchBreak = false
+) {
   const tags = Array.isArray(candidate.tags) ? candidate.tags.map(t => String(t).toLowerCase()) : [];
   const isFood = tags.includes('food');
   const duration = Number(candidate.duration) || 60;
   const rawArrival = prevFinishMins + travelMins;
 
-  // 1. Nghỉ trưa bắt buộc 90 phút (1 tiếng 30p):
-  // - Khi điểm trước kết thúc trong khoảng 11:00 - 12:30 (là điểm cuối buổi sáng)
-  // - Hoặc điểm trước kết thúc sớm hơn 11:00 nhưng nếu đi tiếp điểm sau sẽ lấn quá 12:30
+  // 1a. Đã ăn trưa tại quán `food` ở điểm trước -> bắt buộc nghỉ trưa 90 phút rồi chiều mới đi tiếp
+  if (!hasLunchBreak && pendingLunchBreak) {
+    return {
+      adjustedMins: rawArrival + 90,
+      breakMinutes: 90,
+      nextHasLunch: true,
+      nextHasDinner: hasDinnerBreak,
+      nextPendingLunch: false
+    };
+  }
+
+  // 1b. Khung giờ 11:30 - 13:00 đến địa điểm có tag `food`: cho vào ăn luôn, đánh dấu nghỉ trưa 90p sau điểm này
+  const isLunchWindow = rawArrival >= 11 * 60 + 30 && rawArrival <= 13 * 60;
+  if (!hasLunchBreak && !pendingLunchBreak && isFood && isLunchWindow) {
+    return {
+      adjustedMins: rawArrival,
+      breakMinutes: 0,
+      nextHasLunch: false,
+      nextHasDinner: hasDinnerBreak,
+      nextPendingLunch: true
+    };
+  }
+
+  // 1c. Không phải quán ăn trong khung trưa: giữ logic nghỉ trưa 90 phút khi kết thúc buổi sáng hoặc lấn quá 12:30
   if (!hasLunchBreak) {
     const endedInLunchWindow = prevFinishMins >= 11 * 60 && prevFinishMins <= 12 * 60 + 30;
     const wouldCrossNoon = prevFinishMins < 11 * 60 && rawArrival + duration > 12 * 60 + 30;
@@ -90,7 +119,8 @@ function applyMealBreak(prevFinishMins, travelMins, candidate, hasLunchBreak, ha
         adjustedMins: rawArrival + 90,
         breakMinutes: 90,
         nextHasLunch: true,
-        nextHasDinner: hasDinnerBreak
+        nextHasDinner: hasDinnerBreak,
+        nextPendingLunch: false
       };
     }
   }
@@ -101,7 +131,8 @@ function applyMealBreak(prevFinishMins, travelMins, candidate, hasLunchBreak, ha
       adjustedMins: rawArrival + 90,
       breakMinutes: 90,
       nextHasLunch: hasLunchBreak,
-      nextHasDinner: true
+      nextHasDinner: true,
+      nextPendingLunch: pendingLunchBreak
     };
   }
 
@@ -109,7 +140,8 @@ function applyMealBreak(prevFinishMins, travelMins, candidate, hasLunchBreak, ha
     adjustedMins: rawArrival,
     breakMinutes: 0,
     nextHasLunch: hasLunchBreak,
-    nextHasDinner: hasDinnerBreak
+    nextHasDinner: hasDinnerBreak,
+    nextPendingLunch: pendingLunchBreak
   };
 }
 
@@ -129,7 +161,7 @@ function findOptimalOrderByPermutation(places, startMins, endMins, strictTimeWin
   const used = new Array(n).fill(false);
   const currentOrder = [];
 
-  function backtrack(currentMins, totalDist, totalPenalty, lastPlace, hasLunch, hasDinner) {
+  function backtrack(currentMins, totalDist, totalPenalty, lastPlace, hasLunch, hasDinner, pendingLunch) {
     // Cắt tỉa nhánh nếu chi phí hiện tại đã tệ hơn phương án tốt nhất
     const currentScore = totalDist + totalPenalty;
     if (bestOrder && currentScore >= bestCost && totalPenalty >= 0) {
@@ -156,12 +188,14 @@ function findOptimalOrderByPermutation(places, startMins, endMins, strictTimeWin
       let arrivalMins = currentMins + travelMins;
       let nextHasLunch = hasLunch;
       let nextHasDinner = hasDinner;
+      let nextPendingLunch = pendingLunch;
 
       if (lastPlace) {
-        const meal = applyMealBreak(currentMins, travelMins, candidate, hasLunch, hasDinner);
+        const meal = applyMealBreak(currentMins, travelMins, candidate, hasLunch, hasDinner, pendingLunch);
         arrivalMins = meal.adjustedMins;
         nextHasLunch = meal.nextHasLunch;
         nextHasDinner = meal.nextHasDinner;
+        nextPendingLunch = meal.nextPendingLunch;
       }
 
       const openMins = timeToMinutes(candidate.openingTime, 6 * 60);
@@ -196,7 +230,8 @@ function findOptimalOrderByPermutation(places, startMins, endMins, strictTimeWin
         totalPenalty + timePenalty + zoneSwitchPenalty,
         candidate,
         nextHasLunch,
-        nextHasDinner
+        nextHasDinner,
+        nextPendingLunch
       );
 
       currentOrder.pop();
@@ -204,7 +239,7 @@ function findOptimalOrderByPermutation(places, startMins, endMins, strictTimeWin
     }
   }
 
-  backtrack(startMins, 0, 0, null, false, false);
+  backtrack(startMins, 0, 0, null, false, false, false);
   return bestOrder;
 }
 
@@ -321,6 +356,7 @@ export function scheduleTimeSlots(dayBundles, startTime = '08:00', endTime = '21
     let currentMins = startMins;
     let hasLunchBreak = false;
     let hasDinnerBreak = false;
+    let pendingLunchBreak = false;
     const activities = [];
     let dayTotalCost = 0;
     let dayTotalDuration = 0;
@@ -337,11 +373,19 @@ export function scheduleTimeSlots(dayBundles, startTime = '08:00', endTime = '21
 
       let breakMinutes = 0;
       if (index > 0) {
-        const meal = applyMealBreak(currentMins - travelTime, travelTime, place, hasLunchBreak, hasDinnerBreak);
+        const meal = applyMealBreak(
+          currentMins - travelTime,
+          travelTime,
+          place,
+          hasLunchBreak,
+          hasDinnerBreak,
+          pendingLunchBreak
+        );
         currentMins = meal.adjustedMins;
         breakMinutes = meal.breakMinutes;
         hasLunchBreak = meal.nextHasLunch;
         hasDinnerBreak = meal.nextHasDinner;
+        pendingLunchBreak = meal.nextPendingLunch;
       }
 
       // Nếu đến trước giờ mở cửa của địa điểm, đợi đến lúc mở cửa để không xếp sai giờ

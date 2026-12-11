@@ -49,11 +49,62 @@ export default function ExplorePage({
   const [placesError, setPlacesError] = useState('');
   const [placesReloadKey, setPlacesReloadKey] = useState(0);
 
+  // Helper format YYYY-MM-DD & cộng ngày
+  const toYMD = (dateObj) => {
+    const y = dateObj.getFullYear();
+    const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+    const d = String(dateObj.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  };
+  const addDaysYMD = (ymd, offset) => {
+    const [y, m, d] = ymd.split('-').map(Number);
+    const dt = new Date(y, m - 1, d);
+    dt.setDate(dt.getDate() + offset);
+    return toYMD(dt);
+  };
+
   // Planner parameters
+  const [startDate, setStartDate] = useState(() => toYMD(new Date()));
+  const [endDate, setEndDate] = useState(() => addDaysYMD(toYMD(new Date()), 1));
   const [daysCount, setDaysCount] = useState(2);
   const [budget, setBudget] = useState(1000000);
   const [selectedPreferences, setSelectedPreferences] = useState([]);
+  const [aiMode, setAiMode] = useState('rag'); // 'rag' | 'fast'
   const [isPlanning, setIsPlanning] = useState(false);
+
+  const handleStartDateChange = (newStart) => {
+    if (!newStart) return;
+    setStartDate(newStart);
+    const s = new Date(newStart);
+    const e = new Date(endDate);
+    if (e < s) {
+      const nextEnd = addDaysYMD(newStart, daysCount - 1);
+      setEndDate(nextEnd);
+    } else {
+      const diff = Math.max(1, Math.min(Math.round((e - s) / (1000 * 60 * 60 * 24)) + 1, 7));
+      setDaysCount(diff);
+    }
+  };
+
+  const handleEndDateChange = (newEnd) => {
+    if (!newEnd) return;
+    const s = new Date(startDate);
+    const e = new Date(newEnd);
+    if (e < s) {
+      setEndDate(startDate);
+      setDaysCount(1);
+    } else {
+      const diff = Math.max(1, Math.min(Math.round((e - s) / (1000 * 60 * 60 * 24)) + 1, 7));
+      setEndDate(addDaysYMD(startDate, diff - 1));
+      setDaysCount(diff);
+    }
+  };
+
+  const handleDaysChange = (newDays) => {
+    const clamped = Math.max(1, Math.min(Number(newDays) || 2, 7));
+    setDaysCount(clamped);
+    setEndDate(addDaysYMD(startDate, clamped - 1));
+  };
 
   // Khi đổi thành phố, xóa lịch trình cũ của thành phố trước để tránh hiển thị nhầm
   useEffect(() => {
@@ -211,9 +262,13 @@ export default function ExplorePage({
       const planResult = await generateItineraryApi({
         city: selectedCity,
         days: daysCount,
+        startDate,
+        endDate,
         budget,
         tags: selectedPreferences,
-        mustVisitIds: cityCartItems.map((p) => Number(p.id)).filter(Number.isFinite)
+        mustVisitIds: cityCartItems.map((p) => Number(p.id)).filter(Number.isFinite),
+        skipAi: aiMode === 'fast',
+        enableRag: aiMode === 'rag'
       });
       onGeneratedPlanChange(planResult);
       showToast('Đã tạo và tối ưu lịch trình thành công!');
@@ -477,13 +532,19 @@ export default function ExplorePage({
         <PlannerSidebar
           selectedCity={selectedCity}
           onCityChange={handleCityChange}
+          startDate={startDate}
+          onStartDateChange={handleStartDateChange}
+          endDate={endDate}
+          onEndDateChange={handleEndDateChange}
           daysCount={daysCount}
-          onDaysChange={setDaysCount}
+          onDaysChange={handleDaysChange}
           budget={budget}
           onBudgetChange={setBudget}
           selectedPreferences={selectedPreferences}
           onTogglePreference={handleTogglePreference}
           onClearPreferences={() => setSelectedPreferences([])}
+          aiMode={aiMode}
+          onAiModeChange={setAiMode}
           onSubmit={handleGeneratePlan}
           isLoading={isPlanning}
           pinnedCount={cityCartItems.length}
@@ -492,6 +553,7 @@ export default function ExplorePage({
         <PlannerResults
           plan={generatedPlan}
           isLoading={isPlanning}
+          aiMode={aiMode}
           onSavePlan={() => onSavePlan(generatedPlan)}
           onOpenSwap={handleOpenSwapModal}
           onSelectPlace={setSelectedPlace}

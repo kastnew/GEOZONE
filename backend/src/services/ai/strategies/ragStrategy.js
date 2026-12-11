@@ -1,5 +1,5 @@
 import { BaseAiNarrativeStrategy } from './ilpStrategy.js';
-import { getGenAIClient } from '../llmClient.js';
+import { generateJsonCompletion } from '../llmClient.js';
 import { RAG_ENRICHED_SYSTEM_PROMPT } from '../prompts/systemPrompts.js';
 import { buildRagEnrichedPrompt } from '../prompts/narrativePrompt.js';
 import { knowledgeRetriever } from '../rag/knowledgeRetriever.js';
@@ -10,9 +10,8 @@ import { logger } from '../../../utils/logger.js';
 /**
  * PHƯƠNG ÁN 2 (CÓ RAG - Hybrid Knowledge-Augmented Generation):
  * - Backend chọn danh sách địa điểm theo Zone + Ràng buộc.
- * - Module Knowledge Retriever truy xuất các mẩu cẩm nang văn hóa, lưu ý ẩm thực, tips thực tế.
- * - Prompt được Augment thêm tri thức ngữ cảnh.
- * - LLM sinh ra lịch trình giàu chiều sâu (có travel tips, lưu ý trang phục, món ăn chuẩn vị...).
+ * - Module Knowledge Retriever truy xuất các mẩu cẩm nang theo thành phố + Semantic Search (HuggingFace Embedding).
+ * - Prompt được Augment thêm tri thức ngữ cảnh và gửi sang DeepSeek.
  * - Dữ liệu cốt lõi (ID, giá tiền, giờ giấc) vẫn được Backend hậu kiểm khóa cứng.
  */
 export class RagStrategy extends BaseAiNarrativeStrategy {
@@ -21,41 +20,36 @@ export class RagStrategy extends BaseAiNarrativeStrategy {
   }
 
   async generateNarrative(draftDays, request, totalActualCost) {
-    logger.info('[AI Strategy] Đang thực thi Phương án 2: CÓ RAG (Hybrid Knowledge Augmented)');
+    logger.info('[AI Strategy] Đang thực thi Phương án 2: CÓ RAG (DeepSeek + HuggingFace Embedding)');
 
-    // Tập hợp toàn bộ places xuất hiện trong lịch trình
     const placesInPlan = draftDays.flatMap(d =>
       d.activities.map(a => ({
         id: a.placeId,
         name: a.placeName,
         city: request.city,
         zoneId: a.zoneId,
+        zoneName: a.zoneName || d.zoneName,
+        timeSlot: a.timeSlot,
         estimatedCost: a.estimatedCost,
         duration: a.duration,
-        popularity: 1,
-        tags: []
+        tags: a.tags || []
       }))
     );
 
-    // Bước RAG: Truy xuất tri thức bổ trợ từ Vector/Document Store
-    const retrievedContexts = await knowledgeRetriever.retrieveContextForPlaces(placesInPlan);
+    // Bước RAG: Truy xuất tri thức bổ trợ theo thành phố từ Vector Store
+    const retrievedContexts = await knowledgeRetriever.retrieveContextForPlaces(placesInPlan, request.city);
 
     const prompt = buildRagEnrichedPrompt(draftDays, request.preferences, retrievedContexts);
-    const aiClient = getGenAIClient();
-
     let rawAiResponse = '';
+
     try {
-      const response = await aiClient.models.generateContent({
+      rawAiResponse = await generateJsonCompletion({
         model: ENV.LLM_MODEL,
-        contents: prompt,
-        config: {
-          systemInstruction: RAG_ENRICHED_SYSTEM_PROMPT,
-          responseMimeType: 'application/json'
-        }
+        systemPrompt: RAG_ENRICHED_SYSTEM_PROMPT,
+        userPrompt: prompt
       });
-      rawAiResponse = response.text || '{}';
     } catch (error) {
-      logger.error('[AI Strategy] Lỗi khi gọi Gemini RAG, fallback sang template giàu thông tin', error);
+      logger.error('[AI Strategy] Lỗi khi gọi DeepSeek RAG, fallback sang template giàu thông tin', error);
       rawAiResponse = JSON.stringify({
         overallSummary: `Hành trình cẩm nang du lịch ${request.city} ${request.days} ngày kết hợp phân vùng địa lý và tri thức bản địa.`,
         days: draftDays.map(d => ({
@@ -70,8 +64,17 @@ export class RagStrategy extends BaseAiNarrativeStrategy {
       });
     }
 
-    // Kiểm tra và bảo vệ tính toàn vẹn dữ liệu
     const finalDays = validateAndMergeNarrative(draftDays, rawAiResponse);
+
+    let overallSummary = `Hành trình du lịch ${request.city} được làm giàu bằng cẩm nang thực tế và phân vùng hợp lý.`;
+    try {
+      const parsed = JSON.parse(rawAiResponse.replace(/```json/g, '').replace(/```/g, '').trim());
+      if (parsed?.overallSummary) {
+        overallSummary = parsed.overallSummary;
+      }
+    } catch {
+      // Giữ fallback summary nếu JSON parse lỗi
+    }
 
     return {
       planId: `plan_rag_${Date.now()}`,
@@ -80,7 +83,7 @@ export class RagStrategy extends BaseAiNarrativeStrategy {
       totalBudget: request.totalBudget,
       actualCost: totalActualCost,
       strategyUsed: this.strategyName,
-      overallSummary: `Hành trình du lịch ${request.city} được làm giàu bằng cẩm nang thực tế và phân vùng hợp lý.`,
+      overallSummary,
       days: finalDays
     };
   }

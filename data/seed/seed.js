@@ -243,29 +243,33 @@ async function main() {
         await tx.$queryRaw`SELECT setval(pg_get_serial_sequence('places', 'id'), 1, false)`;
       }
 
+      let nextId = maxExistingId;
+      const placesToInsert = [];
       const placeTagRows = [];
+
       for (const place of placeEntries) {
         const zone = zonesByCode.get(place.zoneCode);
         if (!zone) throw new Error(`Không tìm thấy Zone ${place.zoneCode} cho "${place.name}".`);
 
+        const placeId = place.preservedId || (++nextId);
         const placeData = mapPlaceData(place, zone.id);
-        const savedPlace = place.preservedId
-          ? await tx.place.create({ data: { id: place.preservedId, ...placeData } })
-          : await tx.place.create({ data: placeData });
+        placesToInsert.push({ id: placeId, ...placeData });
+
         const tagIds = [...new Set(
           (Array.isArray(place.tags) ? place.tags : [])
             .map((name) => tagsByName.get(String(name).trim().toLowerCase())?.id)
             .filter((id) => id !== undefined)
         )];
-        placeTagRows.push(...tagIds.map((tagId) => ({ placeId: savedPlace.id, tagId })));
+        placeTagRows.push(...tagIds.map((tagId) => ({ placeId, tagId })));
       }
 
+      if (placesToInsert.length) await tx.place.createMany({ data: placesToInsert });
       if (placeTagRows.length) await tx.placeTag.createMany({ data: placeTagRows });
       if (favoritesToRestore.length) {
         await tx.userFavorite.createMany({ data: favoritesToRestore });
       }
       await tx.$queryRaw`SELECT setval(pg_get_serial_sequence('places', 'id'), COALESCE((SELECT MAX(id) FROM places), 1), true)`;
-    });
+    }, { maxWait: 20000, timeout: 120000 });
 
     console.log(`✅ Đã xóa và nạp lại ${placeEntries.length} places; giữ nguyên ${favoritesToRestore.length} favorites.`);
   } else {

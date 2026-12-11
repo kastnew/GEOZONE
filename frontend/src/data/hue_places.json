@@ -12,7 +12,10 @@
     "latitude": 16.4698,
     "longitude": 107.5784,
     "popularity": 0.99,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Đường 23 Tháng 8, Thuận Hòa, Phú Xuân, Thành phố Huế"
   },
   {
@@ -28,7 +31,11 @@
     "latitude": 16.4537,
     "longitude": 107.5445,
     "popularity": 0.96,
-    "tags": ["culture", "sightseeing", "nature"],
+    "tags": [
+      "culture",
+      "sightseeing",
+      "nature"
+    ],
     "address": "Đường Nguyễn Phúc Nguyên, Hương Long, Thành phố Huế"
   },
   {
@@ -44,7 +51,10 @@
     "latitude": 16.4743,
     "longitude": 107.5871,
     "popularity": 0.85,
-    "tags": ["food", "culture"],
+    "tags": [
+      "food",
+      "culture"
+    ],
     "address": "02 Trần Hưng Đạo, Phú Hòa, Thành phố Huế"
   },
   {
@@ -60,7 +70,9 @@
     "latitude": 16.469,
     "longitude": 107.574,
     "popularity": 0.82,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "03 Lê Trực, Thuận Thành, Thành phố Huế"
   },
   {
@@ -76,7 +88,10 @@
     "latitude": 16.463,
     "longitude": 107.599,
     "popularity": 0.8,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "179B Phan Đình Phùng, Phú Nhuận, Thành phố Huế"
   },
   {
@@ -92,7 +107,10 @@
     "latitude": 16.4722,
     "longitude": 107.5733,
     "popularity": 0.75,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Đường Tịnh Tâm, Thuận Thành, Thành phố Huế"
   },
   {
@@ -108,7 +126,11 @@
     "latitude": 16.4905,
     "longitude": 107.594,
     "popularity": 0.72,
-    "tags": ["culture", "sightseeing", "food"],
+    "tags": [
+      "culture",
+      "sightseeing",
+      "food"
+    ],
     "address": "66 Bao Vinh, Hương Vinh, Thành phố Huế"
   },
   {
@@ -124,7 +146,10 @@
     "latitude": 16.4683,
     "longitude": 107.581,
     "popularity": 0.9,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Đường Lê Duẩn, Thuận Hòa, Thành phố Huế"
   },
   {
@@ -140,7 +165,9 @@
     "latitude": 16.459,
     "longitude": 107.595,
     "popularity": 0.7,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "101 Bà Triệu, Phú Hội, Thành phố Huế"
   },
   {
@@ -156,7 +183,9 @@
     "latitude": 16.4555,
     "longitude": 107.5895,
     "popularity": 0.75,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "01 Kiệt 29 Hùng Vương, Phú Hội, Thành phố Huế"
   },
   {
@@ -172,7 +201,10 @@
     "latitude": 16.4693,
     "longitude": 107.5898,
     "popularity": 0.97,
-    "tags": ["sightseeing", "nightlife"],
+    "tags": [
+      "sightseeing",
+      "nightlife"
+    ],
     "address": "Bờ Nam Sông Hương, Phú Hội, Thành phố Huế"
   },
   {
@@ -188,7 +220,11 @@
     "latitude": 16.464,
     "longitude": 107.587,
     "popularity": 0.78,
-    "tags": ["nightlife", "sightseeing", "food"],
+    "tags": [
+      "nightlife",
+      "sightseeing",
+      "food"
+    ],
     "address": "Đường Nguyễn Đình Chiểu, Phú Hội, Thành phố Huế"
   },
   {
@@ -204,7 +240,10 @@
     "latitude": 16.4663,
     "longitude": 107.59,
     "popularity": 0.85,
-    "tags": ["nightlife", "culture"],
+    "tags": [
+      "nightlife",
+      "culture"
+    ],
     "address": "Bến Tòa Khâm, 49 Lê Lợi, Thành phố Huế"
   },
   {
@@ -220,7 +259,10 @@
     "latitude": 16.459,
     "longitude": 107.592,
     "popularity": 0.8,
-    "tags": ["nightlife", "food"],
+    "tags": [
+      "nightlife",
+      "food"
+    ],
     "address": "Phạm Ngũ Lão – Chu Văn An – Võ Thị Sáu, Phú Hội, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -236,7 +278,10 @@
     "latitude": 16.4602,
     "longitude": 107.594,
     "popularity": 0.7,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "12 Lê Lợi, Vĩnh Ninh, Thành phố Huế"
   },
   {
@@ -252,7 +297,10 @@
     "latitude": 16.4573,
     "longitude": 107.5787,
     "popularity": 0.7,
-    "tags": ["sightseeing", "culture"],
+    "tags": [
+      "sightseeing",
+      "culture"
+    ],
     "address": "02 Bùi Thị Xuân, Phường Đúc, Thành phố Huế"
   },
   {
@@ -268,7 +316,10 @@
     "latitude": 16.4775,
     "longitude": 107.601,
     "popularity": 0.75,
-    "tags": ["food", "culture"],
+    "tags": [
+      "food",
+      "culture"
+    ],
     "address": "64 Kiệt 7 Ưng Bình, Vỹ Dạ, Thành phố Huế"
   },
   {
@@ -284,7 +335,9 @@
     "latitude": 16.458,
     "longitude": 107.591,
     "popularity": 0.72,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "08 Nguyễn Bỉnh Khiêm, Phú Cát, Thành phố Huế"
   },
   {
@@ -300,7 +353,9 @@
     "latitude": 16.463,
     "longitude": 107.588,
     "popularity": 0.75,
-    "tags": ["food"],
+    "tags": [
+      "food"
+    ],
     "address": "47 Nguyễn Công Trứ, Phú Hội, Thành phố Huế"
   },
   {
@@ -316,7 +371,10 @@
     "latitude": 16.4695,
     "longitude": 107.5845,
     "popularity": 0.7,
-    "tags": ["sightseeing", "nature"],
+    "tags": [
+      "sightseeing",
+      "nature"
+    ],
     "address": "Đường Lê Duẩn, Thuận Hòa, Thành phố Huế"
   },
   {
@@ -332,7 +390,11 @@
     "latitude": 16.437,
     "longitude": 107.564,
     "popularity": 0.93,
-    "tags": ["culture", "nature", "sightseeing"],
+    "tags": [
+      "culture",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Thượng Ba, Thủy Xuân, Thành phố Huế"
   },
   {
@@ -348,7 +410,10 @@
     "latitude": 16.399,
     "longitude": 107.587,
     "popularity": 0.92,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "Xã Thủy Bằng, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -364,7 +429,11 @@
     "latitude": 16.387,
     "longitude": 107.565,
     "popularity": 0.92,
-    "tags": ["culture", "nature", "sightseeing"],
+    "tags": [
+      "culture",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Quốc lộ 49, Hương Thọ, Thành phố Huế"
   },
   {
@@ -380,7 +449,10 @@
     "latitude": 16.373,
     "longitude": 107.541,
     "popularity": 0.75,
-    "tags": ["culture", "nature"],
+    "tags": [
+      "culture",
+      "nature"
+    ],
     "address": "Xã Hương Thọ, Hương Trà, Thành phố Huế"
   },
   {
@@ -396,7 +468,10 @@
     "latitude": 16.431,
     "longitude": 107.56,
     "popularity": 0.78,
-    "tags": ["culture", "sightseeing"],
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
     "address": "84 Huyền Trân Công Chúa, Thủy Xuân, Thành phố Huế"
   },
   {
@@ -412,7 +487,10 @@
     "latitude": 16.4247,
     "longitude": 107.551,
     "popularity": 0.85,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "102 Huyền Trân Công Chúa, Thủy Biều, Thành phố Huế"
   },
   {
@@ -428,7 +506,11 @@
     "latitude": 16.404,
     "longitude": 107.538,
     "popularity": 0.75,
-    "tags": ["nature", "adventure", "sightseeing"],
+    "tags": [
+      "nature",
+      "adventure",
+      "sightseeing"
+    ],
     "address": "Xã Thủy Bằng, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -444,7 +526,9 @@
     "latitude": 16.4425,
     "longitude": 107.599,
     "popularity": 0.7,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Đường Điện Biên Phủ, Trường An, Thành phố Huế"
   },
   {
@@ -460,7 +544,10 @@
     "latitude": 16.4306,
     "longitude": 107.5671,
     "popularity": 0.78,
-    "tags": ["culture", "nature"],
+    "tags": [
+      "culture",
+      "nature"
+    ],
     "address": "Thôn Dương Xuân Thượng III, Thủy Xuân, Thành phố Huế"
   },
   {
@@ -476,7 +563,11 @@
     "latitude": 16.426,
     "longitude": 107.572,
     "popularity": 0.74,
-    "tags": ["culture", "food", "nature"],
+    "tags": [
+      "culture",
+      "food",
+      "nature"
+    ],
     "address": "Phường Thủy Biều, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -492,7 +583,10 @@
     "latitude": 16.5605,
     "longitude": 107.6288,
     "popularity": 0.78,
-    "tags": ["beach", "nature"],
+    "tags": [
+      "beach",
+      "nature"
+    ],
     "address": "Phường Thuận An, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -508,7 +602,10 @@
     "latitude": 16.514,
     "longitude": 107.677,
     "popularity": 0.8,
-    "tags": ["nature", "sightseeing"],
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn Thuận Hòa, Hương Phong, Thành phố Huế"
   },
   {
@@ -524,7 +621,11 @@
     "latitude": 16.52,
     "longitude": 107.699,
     "popularity": 0.78,
-    "tags": ["nature", "food", "sightseeing"],
+    "tags": [
+      "nature",
+      "food",
+      "sightseeing"
+    ],
     "address": "Xã Phú An, Phú Vang, Thành phố Huế"
   },
   {
@@ -540,7 +641,11 @@
     "latitude": 16.43,
     "longitude": 107.642,
     "popularity": 0.88,
-    "tags": ["culture", "sightseeing", "food"],
+    "tags": [
+      "culture",
+      "sightseeing",
+      "food"
+    ],
     "address": "Xã Thủy Thanh, Hương Thủy, Thành phố Huế"
   },
   {
@@ -556,7 +661,11 @@
     "latitude": 16.57,
     "longitude": 107.56,
     "popularity": 0.72,
-    "tags": ["adventure", "nature", "sightseeing"],
+    "tags": [
+      "adventure",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Xã Quảng Lợi, Quảng Điền, Thành phố Huế"
   },
   {
@@ -572,7 +681,11 @@
     "latitude": 16.57,
     "longitude": 107.565,
     "popularity": 0.72,
-    "tags": ["sightseeing", "food", "nature"],
+    "tags": [
+      "sightseeing",
+      "food",
+      "nature"
+    ],
     "address": "Xã Quảng Lợi, Quảng Điền, Thành phố Huế"
   },
   {
@@ -588,7 +701,10 @@
     "latitude": 16.535,
     "longitude": 107.67,
     "popularity": 0.65,
-    "tags": ["beach", "sightseeing"],
+    "tags": [
+      "beach",
+      "sightseeing"
+    ],
     "address": "Xã Hải Dương, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -604,7 +720,9 @@
     "latitude": 16.495,
     "longitude": 107.65,
     "popularity": 0.7,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Xã Phú Mậu, Thuận Hóa, Thành phố Huế"
   },
   {
@@ -620,7 +738,10 @@
     "latitude": 16.45,
     "longitude": 107.735,
     "popularity": 0.65,
-    "tags": ["beach", "nature"],
+    "tags": [
+      "beach",
+      "nature"
+    ],
     "address": "Xã Vinh Thanh, Phú Vang, Thành phố Huế"
   },
   {
@@ -636,7 +757,10 @@
     "latitude": 16.517,
     "longitude": 107.701,
     "popularity": 0.7,
-    "tags": ["food", "nature"],
+    "tags": [
+      "food",
+      "nature"
+    ],
     "address": "Khu vực Đầm Chuồn, Phú An, Thành phố Huế"
   },
   {
@@ -652,7 +776,11 @@
     "latitude": 16.196,
     "longitude": 107.857,
     "popularity": 0.9,
-    "tags": ["nature", "adventure", "sightseeing"],
+    "tags": [
+      "nature",
+      "adventure",
+      "sightseeing"
+    ],
     "address": "Xã Lộc Trì, Phú Lộc, Thành phố Huế"
   },
   {
@@ -668,7 +796,11 @@
     "latitude": 16.1985,
     "longitude": 107.854,
     "popularity": 0.85,
-    "tags": ["adventure", "nature", "sightseeing"],
+    "tags": [
+      "adventure",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Đỉnh núi Bạch Mã, Phú Lộc, Thành phố Huế"
   },
   {
@@ -684,7 +816,10 @@
     "latitude": 16.201,
     "longitude": 107.849,
     "popularity": 0.82,
-    "tags": ["adventure", "nature"],
+    "tags": [
+      "adventure",
+      "nature"
+    ],
     "address": "VQG Bạch Mã, Phú Lộc, Thành phố Huế"
   },
   {
@@ -700,7 +835,11 @@
     "latitude": 16.235,
     "longitude": 108.07,
     "popularity": 0.88,
-    "tags": ["beach", "nature", "sightseeing"],
+    "tags": [
+      "beach",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thị trấn Lăng Cô, Phú Lộc, Thành phố Huế"
   },
   {
@@ -716,7 +855,11 @@
     "latitude": 16.305,
     "longitude": 108.03,
     "popularity": 0.78,
-    "tags": ["nature", "sightseeing", "food"],
+    "tags": [
+      "nature",
+      "sightseeing",
+      "food"
+    ],
     "address": "Đường Nguyễn Văn, Thị trấn Lăng Cô, Phú Lộc, Thành phố Huế"
   },
   {
@@ -732,7 +875,11 @@
     "latitude": 16.33,
     "longitude": 107.82,
     "popularity": 0.78,
-    "tags": ["culture", "nature", "sightseeing"],
+    "tags": [
+      "culture",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Xã Lộc Hòa, Phú Lộc, Thành phố Huế"
   },
   {
@@ -748,7 +895,11 @@
     "latitude": 16.202,
     "longitude": 108.128,
     "popularity": 0.85,
-    "tags": ["adventure", "sightseeing", "culture"],
+    "tags": [
+      "adventure",
+      "sightseeing",
+      "culture"
+    ],
     "address": "Thị trấn Lăng Cô, Phú Lộc, Thành phố Huế"
   },
   {
@@ -764,7 +915,10 @@
     "latitude": 16.335,
     "longitude": 107.93,
     "popularity": 0.78,
-    "tags": ["nature", "adventure"],
+    "tags": [
+      "nature",
+      "adventure"
+    ],
     "address": "Xã Lộc Tiến, Phú Lộc, Thành phố Huế"
   },
   {
@@ -780,7 +934,11 @@
     "latitude": 16.31,
     "longitude": 108.09,
     "popularity": 0.75,
-    "tags": ["beach", "adventure", "nature"],
+    "tags": [
+      "beach",
+      "adventure",
+      "nature"
+    ],
     "address": "Xã Lộc Vĩnh, Phú Lộc, Thành phố Huế"
   },
   {
@@ -796,7 +954,316 @@
     "latitude": 16.237,
     "longitude": 108.072,
     "popularity": 0.72,
-    "tags": ["food", "beach"],
+    "tags": [
+      "food",
+      "beach"
+    ],
     "address": "Chân cầu Lăng Cô, Phú Lộc, Thành phố Huế"
+  },
+  {
+    "id": 51,
+    "name": "Cơm hến Bà Cam",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 30000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "13:00",
+    "latitude": 16.48368089371326,
+    "longitude": 107.6005256393399,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "49 Tùng Thiện Vương, Vỹ Dạ, Tp. Huế"
+  },
+  {
+    "id": 52,
+    "name": "Cơm hến Đập Đá",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 15000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "22:00",
+    "latitude": 16.47468529356692,
+    "longitude": 107.59570075653151,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "1 Hàn Mặc Tử, Vỹ Dạ, Thành phố Huế, Tp. Huế"
+  },
+  {
+    "id": 53,
+    "name": "Cơm hến Hoa Đông",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 25000,
+    "duration": 30,
+    "openingTime": "07:15",
+    "closingTime": "21:30",
+    "latitude": 16.47949879124008,
+    "longitude": 107.59359346844857,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "64/7 Ưng Bình, Vỹ Dạ, Thành phố Huế"
+  },
+  {
+    "id": 54,
+    "name": "Quán Hạnh",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 72500,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "21:00",
+    "latitude": 16.466514649904543,
+    "longitude": 107.59501013564075,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "11-15 Đường Phó Đức Chính, Phú Hội, Thành phố Huế"
+  },
+  {
+    "id": 55,
+    "name": "Bánh Khoái Hồng Mai",
+    "city": "Hue",
+    "zoneCode": "Z1",
+    "zoneName": "Kinh Thành & Bắc Sông Hương",
+    "estimatedCost": 72500,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 16.474814063175913,
+    "longitude": 107.58057179516113,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "110 Đinh Tiên Hoàng, Phú Xuân, Huế"
+  },
+  {
+    "id": 56,
+    "name": "Bánh ướt đặc sản xứ Truồi Dung Ngô",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 35000,
+    "duration": 30,
+    "openingTime": "07:30",
+    "closingTime": "22:00",
+    "latitude": 16.466580661061073,
+    "longitude": 107.59875416632522,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "49 Lê Quý Đôn, Thuận Hóa, Huế"
+  },
+  {
+    "id": 57,
+    "name": "Bánh ép Huệ",
+    "city": "Hue",
+    "zoneCode": "Z3",
+    "zoneName": "Cụm Lăng Tẩm & Đồi Cảnh Quan",
+    "estimatedCost": 25000,
+    "duration": 30,
+    "openingTime": "14:00",
+    "closingTime": "21:00",
+    "latitude": 16.436135344719514,
+    "longitude": 107.56300006632479,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "118 Lê Ng. Cát, Thủy Xuân, Thành phố Huế"
+  },
+  {
+    "id": 58,
+    "name": "Bún bò Huế bà Tuyết",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 42500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "13:00",
+    "latitude": 16.471496432161764,
+    "longitude": 107.5975827528327,
+    "popularity": 0.68,
+    "tags": [
+      "food"
+    ],
+    "address": "47 Nguyễn Công Trứ, Thành phố Huế, Tp. Huế"
+  },
+  {
+    "id": 59,
+    "name": "Quán Cẩm",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 16.470214124763654,
+    "longitude": 107.59349535098312,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "45 Lê Lợi, Thuận Hóa, Huế"
+  },
+  {
+    "id": 60,
+    "name": "Bún bò O Tý",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 42500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "22:00",
+    "latitude": 16.479492006161184,
+    "longitude": 107.58915280719752,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "05 Nguyễn Du, P. Phú Cát, Tp. Huế"
+  },
+  {
+    "id": 61,
+    "name": "Nhà hàng chay Sân Mây",
+    "city": "Hue",
+    "zoneCode": "Z4",
+    "zoneName": "Đầm Phá Tam Giang & Biển Thuận An",
+    "estimatedCost": 137500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "22:30",
+    "latitude": 16.688732476065898,
+    "longitude": 107.66474881260635,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "08 Thanh Tịnh, Vỹ Dạ, Tp. Huế"
+  },
+  {
+    "id": 62,
+    "name": "Quán chay Mộc Nhiên",
+    "city": "Hue",
+    "zoneCode": "Z4",
+    "zoneName": "Đầm Phá Tam Giang & Biển Thuận An",
+    "estimatedCost": 21000,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "21:00",
+    "latitude": 16.629677215419466,
+    "longitude": 107.66446042099378,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "1 Hàn Thuyên, P. Phú Hậu, Tp. Huế"
+  },
+  {
+    "id": 63,
+    "name": "Cơm chay dưỡng sinh Liên Hoa",
+    "city": "Hue",
+    "zoneCode": "Z4",
+    "zoneName": "Đầm Phá Tam Giang & Biển Thuận An",
+    "estimatedCost": 35000,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "22:00",
+    "latitude": 16.64433405929931,
+    "longitude": 107.66417200924866,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "3 Lê Quý Đôn, P. Phú Nhuận, Tp. Huế"
+  },
+  {
+    "id": 64,
+    "name": "Cơm A Cà",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 22500,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "14:00",
+    "latitude": 16.457832849490426,
+    "longitude": 107.58476630719754,
+    "popularity": 0.62,
+    "tags": [
+      "food"
+    ],
+    "address": "56 Nguyễn Huệ, P. Vĩnh Ninh, Tp. Huế"
+  },
+  {
+    "id": 65,
+    "name": "Nhà hàng Cơm niêu Chạn",
+    "city": "Hue",
+    "zoneCode": "Z2",
+    "zoneName": "Trung tâm Nam Sông Hương",
+    "estimatedCost": 150000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "14:00",
+    "latitude": 16.468622767722586,
+    "longitude": 107.59697678166802,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "19 Nguyễn Thái Học, Thành phố Huế"
+  },
+  {
+    "id": 66,
+    "name": "Nem chua rán Khang",
+    "city": "Hue",
+    "zoneCode": "Z1",
+    "zoneName": "Kinh Thành & Bắc Sông Hương",
+    "estimatedCost": 20000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "11:00",
+    "latitude": 16.47433408687356,
+    "longitude": 107.57196329516148,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "119 Ngô Thế Lân, Tây Lộc, Tp. Huế"
+  },
+  {
+    "id": 67,
+    "name": "Quán ốc Minh Nghĩa",
+    "city": "Hue",
+    "zoneCode": "Z3",
+    "zoneName": "Cụm Lăng Tẩm & Đồi Cảnh Quan",
+    "estimatedCost": 37500,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 16.441212726622926,
+    "longitude": 107.58347240495463,
+    "popularity": 0.78,
+    "tags": [
+      "food"
+    ],
+    "address": "253 Phan Bội Châu, Trường An, Tp. Huế"
   }
 ]

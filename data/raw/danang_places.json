@@ -12,7 +12,10 @@
     "latitude": 16.0694,
     "longitude": 108.2162,
     "popularity": 0.95,
-    "tags": ["food", "culture"],
+    "tags": [
+      "food",
+      "culture"
+    ],
     "address": "290 Hùng Vương, Vĩnh Trung, Hải Châu, Đà Nẵng"
   },
   {
@@ -28,7 +31,9 @@
     "latitude": 16.0603,
     "longitude": 108.2235,
     "popularity": 0.85,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Số 02 đường 2 Tháng 9, Bình Hiên, Hải Châu, Đà Nẵng"
   },
   {
@@ -44,40 +49,67 @@
     "latitude": 16.0612,
     "longitude": 108.2272,
     "popularity": 0.98,
-    "tags": ["nightlife", "sightseeing"],
+    "tags": [
+      "nightlife",
+      "sightseeing"
+    ],
     "address": "Đường Nguyễn Văn Linh, Phước Ninh, Hải Châu, Đà Nẵng"
   },
   {
     "id": 4,
-    "name": "Bãi biển Mỹ Khê",
+    "name": "Chợ Hàn",
     "city": "Da Nang",
-    "zoneCode": "Z2",
-    "zoneName": "Ven biển Sơn Trà - Ngũ Hành Sơn",
-    "estimatedCost": 0,
-    "duration": 120,
-    "openingTime": "05:00",
-    "closingTime": "19:00",
-    "latitude": 16.0544,
-    "longitude": 108.2477,
-    "popularity": 0.99,
-    "tags": ["beach", "nature"],
-    "address": "Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng"
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 100000,
+    "duration": 75,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 16.0683,
+    "longitude": 108.2243,
+    "popularity": 0.9,
+    "tags": [
+      "food",
+      "culture"
+    ],
+    "address": "119 Trần Phú, Hải Châu 1, Hải Châu, Đà Nẵng"
   },
   {
     "id": 5,
-    "name": "Công viên Biển Đông",
+    "name": "Nhà thờ Chính Tòa Đà Nẵng (Nhà thờ Con Gà)",
     "city": "Da Nang",
-    "zoneCode": "Z2",
-    "zoneName": "Ven biển Sơn Trà - Ngũ Hành Sơn",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
     "estimatedCost": 0,
-    "duration": 60,
-    "openingTime": "05:00",
-    "closingTime": "22:00",
-    "latitude": 16.0712,
-    "longitude": 108.2458,
-    "popularity": 0.88,
-    "tags": ["beach", "nature", "sightseeing"],
-    "address": "Đường Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng"
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.0668,
+    "longitude": 108.2234,
+    "popularity": 0.8,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "156 Trần Phú, Hải Châu 1, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 6,
+    "name": "Bảo tàng Đà Nẵng (Thành Điện Hải)",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 20000,
+    "duration": 75,
+    "openingTime": "07:30",
+    "closingTime": "17:00",
+    "latitude": 16.0722,
+    "longitude": 108.2224,
+    "popularity": 0.68,
+    "tags": [
+      "culture"
+    ],
+    "address": "24 Trần Phú, Thạch Thang, Hải Châu, Đà Nẵng"
   },
   {
     "id": 6,
@@ -92,7 +124,10 @@
     "latitude": 16.1001,
     "longitude": 108.2778,
     "popularity": 0.96,
-    "tags": ["culture", "nature"],
+    "tags": [
+      "culture",
+      "nature"
+    ],
     "address": "Hoàng Sa, Thọ Quang, Sơn Trà, Đà Nẵng"
   },
   {
@@ -108,7 +143,10 @@
     "latitude": 16.1189,
     "longitude": 108.2789,
     "popularity": 0.82,
-    "tags": ["adventure", "nature"],
+    "tags": [
+      "adventure",
+      "nature"
+    ],
     "address": "Thọ Quang, Sơn Trà, Đà Nẵng"
   },
   {
@@ -124,7 +162,11 @@
     "latitude": 16.0044,
     "longitude": 108.2612,
     "popularity": 0.92,
-    "tags": ["culture", "nature", "adventure"],
+    "tags": [
+      "culture",
+      "nature",
+      "adventure"
+    ],
     "address": "81 Huyền Trân Công Chúa, Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
   },
   {
@@ -140,7 +182,9 @@
     "latitude": 16.0021,
     "longitude": 108.2588,
     "popularity": 0.78,
-    "tags": ["culture"],
+    "tags": [
+      "culture"
+    ],
     "address": "Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
   },
   {
@@ -148,7 +192,7 @@
     "name": "Bà Nà Hills & Cầu Vàng",
     "city": "Da Nang",
     "zoneCode": "Z5",
-    "zoneName": "Ngoại ô Hòa Vang",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
     "estimatedCost": 900000,
     "duration": 360,
     "openingTime": "08:00",
@@ -156,7 +200,1537 @@
     "latitude": 15.9988,
     "longitude": 107.9944,
     "popularity": 0.99,
-    "tags": ["adventure", "nature", "sightseeing"],
+    "tags": [
+      "adventure",
+      "nature",
+      "sightseeing"
+    ],
     "address": "Thôn An Sơn, Xã Hòa Ninh, Huyện Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 11,
+    "name": "Bãi biển Mỹ Khê",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "05:00",
+    "closingTime": "19:00",
+    "latitude": 16.0544,
+    "longitude": 108.2477,
+    "popularity": 0.99,
+    "tags": [
+      "beach",
+      "nature"
+    ],
+    "address": "Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 12,
+    "name": "Công viên Biển Đông",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "22:00",
+    "latitude": 16.0712,
+    "longitude": 108.2458,
+    "popularity": 0.88,
+    "tags": [
+      "beach",
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Đường Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 13,
+    "name": "Bảo tàng Đà Nẵng (Thành Điện Hải)",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 20000,
+    "duration": 75,
+    "openingTime": "07:30",
+    "closingTime": "17:00",
+    "latitude": 16.0722,
+    "longitude": 108.2224,
+    "popularity": 0.68,
+    "tags": [
+      "culture"
+    ],
+    "address": "24 Trần Phú, Thạch Thang, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 14,
+    "name": "Cầu Sông Hàn (Cầu quay)",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "00:00",
+    "closingTime": "23:59",
+    "latitude": 16.0714,
+    "longitude": 108.2257,
+    "popularity": 0.88,
+    "tags": [
+      "sightseeing",
+      "nightlife"
+    ],
+    "address": "Cầu Sông Hàn, Thạch Thang, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 15,
+    "name": "Phố đi bộ Bạch Đằng & Du thuyền Sông Hàn",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 150000,
+    "duration": 90,
+    "openingTime": "17:00",
+    "closingTime": "22:30",
+    "latitude": 16.069,
+    "longitude": 108.224,
+    "popularity": 0.85,
+    "tags": [
+      "nightlife",
+      "sightseeing"
+    ],
+    "address": "Đường Bạch Đằng, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 16,
+    "name": "Công viên APEC",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "05:00",
+    "closingTime": "23:00",
+    "latitude": 16.0586,
+    "longitude": 108.2264,
+    "popularity": 0.72,
+    "tags": [
+      "sightseeing",
+      "culture"
+    ],
+    "address": "Bình Hiên, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 17,
+    "name": "Bánh tráng cuốn thịt heo Quán Trần",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 120000,
+    "duration": 60,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 16.0716,
+    "longitude": 108.2216,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "04 Lê Duẩn, Hải Châu 1, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 18,
+    "name": "Bãi tắm Phạm Văn Đồng",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "05:00",
+    "closingTime": "19:00",
+    "latitude": 16.0865,
+    "longitude": 108.2467,
+    "popularity": 0.7,
+    "tags": [
+      "beach"
+    ],
+    "address": "Phạm Văn Đồng, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 19,
+    "name": "Chợ đêm Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 80000,
+    "duration": 90,
+    "openingTime": "17:00",
+    "closingTime": "23:30",
+    "latitude": 16.0629,
+    "longitude": 108.2318,
+    "popularity": 0.82,
+    "tags": [
+      "food",
+      "nightlife"
+    ],
+    "address": "Mai Hắc Đế, An Hải Tây, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 20,
+    "name": "Hải sản Bé Mặn",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 250000,
+    "duration": 90,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 16.0738,
+    "longitude": 108.2466,
+    "popularity": 0.85,
+    "tags": [
+      "food",
+      "beach"
+    ],
+    "address": "Lô 11 Võ Nguyên Giáp, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 21,
+    "name": "Bãi biển T20",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "05:00",
+    "closingTime": "19:00",
+    "latitude": 16.0335,
+    "longitude": 108.254,
+    "popularity": 0.68,
+    "tags": [
+      "beach"
+    ],
+    "address": "Bắc Mỹ Phú, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 22,
+    "name": "Chân Cầu Thuận Phước (Ngắm hoàng hôn cửa biển)",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "00:00",
+    "closingTime": "23:59",
+    "latitude": 16.1003,
+    "longitude": 108.2272,
+    "popularity": 0.7,
+    "tags": [
+      "sightseeing",
+      "nature"
+    ],
+    "address": "Chân cầu Thuận Phước, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 23,
+    "name": "Khu phố ẩm thực Hà Bổng",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 70000,
+    "duration": 75,
+    "openingTime": "16:00",
+    "closingTime": "23:00",
+    "latitude": 16.0773,
+    "longitude": 108.2412,
+    "popularity": 0.8,
+    "tags": [
+      "food",
+      "nightlife"
+    ],
+    "address": "Hà Bổng, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 24,
+    "name": "Bãi tắm Sao Biển",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "05:00",
+    "closingTime": "19:00",
+    "latitude": 16.0462,
+    "longitude": 108.2497,
+    "popularity": 0.62,
+    "tags": [
+      "beach",
+      "adventure"
+    ],
+    "address": "Mỹ An, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 25,
+    "name": "Quán Bê Thui Cầu Mống Rạng Đông",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 100000,
+    "duration": 60,
+    "openingTime": "10:00",
+    "closingTime": "21:00",
+    "latitude": 16.0863,
+    "longitude": 108.2404,
+    "popularity": 0.7,
+    "tags": [
+      "food"
+    ],
+    "address": "Phạm Văn Đồng, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 26,
+    "name": "Cây Đa Ngàn Năm Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "17:30",
+    "latitude": 16.1238,
+    "longitude": 108.2872,
+    "popularity": 0.75,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "address": "Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 27,
+    "name": "Nhà Vọng Cảnh & Trạm Radar Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 75,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.1295,
+    "longitude": 108.2765,
+    "popularity": 0.68,
+    "tags": [
+      "sightseeing",
+      "nature"
+    ],
+    "address": "Bán đảo Sơn Trà, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 28,
+    "name": "Bãi Bụt Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.1255,
+    "longitude": 108.303,
+    "popularity": 0.72,
+    "tags": [
+      "beach",
+      "nature"
+    ],
+    "address": "Hoàng Sa, Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 29,
+    "name": "Bãi Rạng Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 60000,
+    "duration": 120,
+    "openingTime": "07:00",
+    "closingTime": "17:00",
+    "latitude": 16.1225,
+    "longitude": 108.3045,
+    "popularity": 0.65,
+    "tags": [
+      "beach",
+      "food",
+      "nature"
+    ],
+    "address": "Hoàng Sa, Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 30,
+    "name": "Hải đăng Tiên Sa (Hải đăng Sơn Trà)",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 20000,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.1345,
+    "longitude": 108.2955,
+    "popularity": 0.62,
+    "tags": [
+      "sightseeing",
+      "nature"
+    ],
+    "address": "Bán đảo Sơn Trà, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 31,
+    "name": "Mũi Nghê (Điểm đón bình minh đầu tiên)",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "04:30",
+    "closingTime": "17:00",
+    "latitude": 16.1385,
+    "longitude": 108.3,
+    "popularity": 0.65,
+    "tags": [
+      "adventure",
+      "nature"
+    ],
+    "address": "Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 32,
+    "name": "Bãi Nam (Bãi Nồm Sơn Trà)",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.113,
+    "longitude": 108.301,
+    "popularity": 0.62,
+    "tags": [
+      "beach",
+      "nature"
+    ],
+    "address": "Bán đảo Sơn Trà, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 33,
+    "name": "Hồ Xanh Sơn Trà",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "06:00",
+    "closingTime": "17:00",
+    "latitude": 16.117,
+    "longitude": 108.3035,
+    "popularity": 0.6,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Hoàng Sa, Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 34,
+    "name": "Động Âm Phủ",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 20000,
+    "duration": 60,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 16.0008,
+    "longitude": 108.2628,
+    "popularity": 0.7,
+    "tags": [
+      "culture",
+      "adventure"
+    ],
+    "address": "Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 35,
+    "name": "Chùa Tam Thai",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 16.0036,
+    "longitude": 108.2641,
+    "popularity": 0.75,
+    "tags": [
+      "culture"
+    ],
+    "address": "Ngọn Thủy Sơn, Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 36,
+    "name": "Chùa Linh Ứng Ngũ Hành Sơn (Chùa Ngoài)",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "17:30",
+    "latitude": 16.0023,
+    "longitude": 108.2639,
+    "popularity": 0.68,
+    "tags": [
+      "culture"
+    ],
+    "address": "Ngọn Thủy Sơn, Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 37,
+    "name": "Vọng Giang Đài (Đài ngắm sông Cổ Cò)",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 0,
+    "duration": 45,
+    "openingTime": "07:00",
+    "closingTime": "17:30",
+    "latitude": 16.0041,
+    "longitude": 108.2644,
+    "popularity": 0.66,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Đỉnh Thủy Sơn, Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 38,
+    "name": "Bãi biển Non Nước",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 0,
+    "duration": 120,
+    "openingTime": "05:00",
+    "closingTime": "19:00",
+    "latitude": 16.0102,
+    "longitude": 108.2737,
+    "popularity": 0.78,
+    "tags": [
+      "beach",
+      "nature"
+    ],
+    "address": "Hòa Hải, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 39,
+    "name": "Bảo tàng Văn hóa Phật giáo Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 0,
+    "duration": 60,
+    "openingTime": "07:30",
+    "closingTime": "17:00",
+    "latitude": 16.0055,
+    "longitude": 108.26,
+    "popularity": 0.6,
+    "tags": [
+      "culture"
+    ],
+    "address": "48 Sư Vạn Hạnh, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 40,
+    "name": "Khu du lịch Làng Tàu Non Nước",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 50000,
+    "duration": 90,
+    "openingTime": "08:00",
+    "closingTime": "21:00",
+    "latitude": 15.9975,
+    "longitude": 108.2655,
+    "popularity": 0.62,
+    "tags": [
+      "culture",
+      "food"
+    ],
+    "address": "Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 41,
+    "name": "Quán Bún bò Bà Diệu",
+    "city": "Da Nang",
+    "zoneCode": "Z4",
+    "zoneName": "Khu vực Ngũ Hành Sơn",
+    "estimatedCost": 45000,
+    "duration": 45,
+    "openingTime": "06:00",
+    "closingTime": "13:00",
+    "latitude": 15.9985,
+    "longitude": 108.2512,
+    "popularity": 0.7,
+    "tags": [
+      "food"
+    ],
+    "address": "Trần Đại Nghĩa, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 42,
+    "name": "Khu du lịch Suối khoáng nóng Núi Thần Tài",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 450000,
+    "duration": 180,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 15.9975,
+    "longitude": 108.0405,
+    "popularity": 0.85,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "address": "Quốc lộ 14G, Hòa Phú, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 43,
+    "name": "Khu du lịch trượt thác Hòa Phú Thành",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 250000,
+    "duration": 180,
+    "openingTime": "08:00",
+    "closingTime": "17:00",
+    "latitude": 15.993,
+    "longitude": 108.051,
+    "popularity": 0.7,
+    "tags": [
+      "adventure",
+      "nature"
+    ],
+    "address": "QL14G, Hòa Phú, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 44,
+    "name": "Làng cổ Phong Nam",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 0,
+    "duration": 90,
+    "openingTime": "06:00",
+    "closingTime": "18:00",
+    "latitude": 16.0069,
+    "longitude": 108.153,
+    "popularity": 0.62,
+    "tags": [
+      "culture",
+      "sightseeing"
+    ],
+    "address": "Xã Hòa Châu, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 45,
+    "name": "Khu du lịch sinh thái Lái Thiêu",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 80000,
+    "duration": 150,
+    "openingTime": "07:00",
+    "closingTime": "17:00",
+    "latitude": 15.9965,
+    "longitude": 108.07,
+    "popularity": 0.6,
+    "tags": [
+      "nature",
+      "food"
+    ],
+    "address": "Hòa Phú, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 46,
+    "name": "Khu du lịch Suối Mơ Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 70000,
+    "duration": 120,
+    "openingTime": "07:00",
+    "closingTime": "17:00",
+    "latitude": 15.9955,
+    "longitude": 108.0115,
+    "popularity": 0.62,
+    "tags": [
+      "nature",
+      "adventure"
+    ],
+    "address": "Hòa Ninh, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 47,
+    "name": "Khu cắm trại Yên Retreat (Ven sông Cu Đê)",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 150000,
+    "duration": 180,
+    "openingTime": "07:00",
+    "closingTime": "20:00",
+    "latitude": 16.1155,
+    "longitude": 108.057,
+    "popularity": 0.6,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Xã Hòa Bắc, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 48,
+    "name": "Đình làng Túy Loan & Phố bánh tráng Túy Loan",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 40000,
+    "duration": 75,
+    "openingTime": "06:00",
+    "closingTime": "17:30",
+    "latitude": 16.0062,
+    "longitude": 108.1186,
+    "popularity": 0.6,
+    "tags": [
+      "culture",
+      "food"
+    ],
+    "address": "Xã Hòa Phong, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 49,
+    "name": "Khu du lịch Rừng Hà Gia",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 50000,
+    "duration": 120,
+    "openingTime": "07:00",
+    "closingTime": "17:00",
+    "latitude": 15.962,
+    "longitude": 108.046,
+    "popularity": 0.6,
+    "tags": [
+      "nature"
+    ],
+    "address": "Giáp ranh Điện Bàn, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 50,
+    "name": "Suối Hoa Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z5",
+    "zoneName": "Ngoại ô Hòa Vang - Bà Nà",
+    "estimatedCost": 100000,
+    "duration": 150,
+    "openingTime": "07:00",
+    "closingTime": "17:00",
+    "latitude": 15.9885,
+    "longitude": 108.076,
+    "popularity": 0.6,
+    "tags": [
+      "nature",
+      "sightseeing"
+    ],
+    "address": "Thôn Phú Túc, Hòa Phú, Hòa Vang, Đà Nẵng"
+  },
+  {
+    "id": 51,
+    "name": "Bún chả cá Đà Nẵng Ông Tạ - Đặc sản Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 52500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 16.216174965824454,
+    "longitude": 108.2068707541236,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "113A, Nguyễn Chí Thanh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 52,
+    "name": "Bánh cuốn Tiến Hưng - Quán ăn ngon ở Quận Hải Châu, Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 34000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:30",
+    "latitude": 16.06556223261291,
+    "longitude": 108.22316184185014,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "190 Trần Phú, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 53,
+    "name": "Bún mắm Vân - Món ngon tại Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 25000,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "22:00",
+    "latitude": 16.069996075093115,
+    "longitude": 108.21741742301619,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "K23/14 Trần Kế Xương, Hải Châu 2, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 54,
+    "name": "Bún mắm Bà Đông",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 25000,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "20:00",
+    "latitude": 16.057653940746142,
+    "longitude": 108.2181998374818,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "145 Huỳnh Thúc Kháng, Bình Hiên, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 55,
+    "name": "Mì Quảng 1A",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 27000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "21:00",
+    "latitude": 16.072610283457198,
+    "longitude": 108.2191800681676,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "5 Hải Phòng, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 56,
+    "name": "Bánh canh NGA",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 32500,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "22:00",
+    "latitude": 16.073644246641255,
+    "longitude": 108.22080219925282,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "78 Nguyễn Chí Thanh, Hải Châu, tp Đà Nẵng"
+  },
+  {
+    "id": 57,
+    "name": "Cao Lầu Lý",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 18500,
+    "duration": 30,
+    "openingTime": "07:00",
+    "closingTime": "21:00",
+    "latitude": 16.0688127939001,
+    "longitude": 108.19326403733585,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "267 Thái Thị Bôi, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 58,
+    "name": "Bún bò huế Bà Thương",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 42500,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "10:30",
+    "latitude": 16.066142014019267,
+    "longitude": 108.22316288350929,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "23 Trần Quốc Toản, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 59,
+    "name": "Bánh Bèo Chén - Bánh đập Anh Thư",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 32000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 16.060626666225676,
+    "longitude": 108.2196223816606,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "251 Phan Châu Trinh, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 60,
+    "name": "Bánh bèo Bà Bé - Món ngon bình dân Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 22500,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "18:30",
+    "latitude": 16.063224759684754,
+    "longitude": 108.21903229543136,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "100 Hoàng Văn Thụ, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 61,
+    "name": "Xôi, Bún măng gà bà Vui",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 30000,
+    "duration": 30,
+    "openingTime": "04:00",
+    "closingTime": "21:00",
+    "latitude": 16.06403825312487,
+    "longitude": 108.22100808351,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "55 Lê Hồng Phong, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 62,
+    "name": "Quán Bún xương 89",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "21:00",
+    "latitude": 16.06988313835684,
+    "longitude": 108.22414055282462,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "89 Trần Phú, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 63,
+    "name": "Hải sản Bà Rô",
+    "city": "Da Nang",
+    "zoneCode": "Z3",
+    "zoneName": "Bán đảo Sơn Trà",
+    "estimatedCost": 770000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "21:30",
+    "latitude": 16.106840338425574,
+    "longitude": 108.25805812583859,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "115 Lý Tử Tấn, Thọ Quang, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 64,
+    "name": "Quán Phở Cồ Long",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "23:00",
+    "latitude": 16.30424621631174,
+    "longitude": 108.27433151953674,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "48 Lê Đình Dương, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 65,
+    "name": "Tiệm Quê Nhà",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 241500,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "14:00",
+    "latitude": 16.081680553306438,
+    "longitude": 108.17200290050096,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "22 Hồng Thái, Hoà Minh, Liên Chiểu, Đà Nẵng"
+  },
+  {
+    "id": 66,
+    "name": "Bánh Canh Ruộng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "11:00",
+    "closingTime": "21:00",
+    "latitude": 16.065769480882942,
+    "longitude": 108.23287386224418,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "20 Hà Thị Thân, An Hải Trung, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 67,
+    "name": "Cơm Nhà Vui",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 77000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 16.066727363520087,
+    "longitude": 108.24437173788263,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "133 Hà Bổng, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 68,
+    "name": "Nhà hàng NHÀ BẾP CHỢ HÀN",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 519500,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "22:00",
+    "latitude": 16.068923158480406,
+    "longitude": 108.224262393304,
+    "popularity": 0.96,
+    "tags": [
+      "food"
+    ],
+    "address": "22 Hùng Vương, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 69,
+    "name": "Nhà Hàng Bếp Xưa",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 135000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "22:00",
+    "latitude": 16.079795474151783,
+    "longitude": 108.22053280665075,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "27 Nguyễn Chí Thanh, Thạch Thang, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 70,
+    "name": "Cơm Niêu Nhà Đỏ",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 180000,
+    "duration": 30,
+    "openingTime": "08:45",
+    "closingTime": "22:00",
+    "latitude": 16.067832383470783,
+    "longitude": 108.20392342235307,
+    "popularity": 0.74,
+    "tags": [
+      "food"
+    ],
+    "address": "86 Đ. Nguyễn Tri Phương, Chính Gián, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 71,
+    "name": "Bếp Cuốn Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 140000,
+    "duration": 30,
+    "openingTime": "10:30",
+    "closingTime": "21:00",
+    "latitude": 16.0581896093836,
+    "longitude": 108.24505393563273,
+    "popularity": 0.98,
+    "tags": [
+      "food"
+    ],
+    "address": "31-33 Trần Bạch Đằng, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 72,
+    "name": "Mít trộn Bà Già",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 12500,
+    "duration": 30,
+    "openingTime": "13:30",
+    "closingTime": "19:30",
+    "latitude": 16.065287542171568,
+    "longitude": 108.2092217104956,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "Kiệt 47 Lý Thái Tổ, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 73,
+    "name": "Bánh tráng kẹp Dì Hoa",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 8500,
+    "duration": 30,
+    "openingTime": "14:30",
+    "closingTime": "21:30",
+    "latitude": 16.052892215423565,
+    "longitude": 108.22002100864582,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "62/2A Núi Thành, Hòa Thuận Đông, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 74,
+    "name": "Quán ốc hút Thanh",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 32500,
+    "duration": 30,
+    "openingTime": "16:00",
+    "closingTime": "23:30",
+    "latitude": 16.070821685361857,
+    "longitude": 108.20946576856777,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "22 - 24 Hoàng Hoa Thám, Tân Chính, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 75,
+    "name": "Quán Cô Hồng - Gỏi cá Nam Ô - Cơ sở 1",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 150000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "21:00",
+    "latitude": 16.06421948268773,
+    "longitude": 108.22204143933149,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "38 Lê Hồng Phong, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 76,
+    "name": "Mỳ Quảng Bà Mua",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 57500,
+    "duration": 30,
+    "openingTime": "06:30",
+    "closingTime": "21:30",
+    "latitude": 16.06619025092446,
+    "longitude": 108.21912731330629,
+    "popularity": 0.76,
+    "tags": [
+      "food"
+    ],
+    "address": "19 - 21 Trần Bình Trọng, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 77,
+    "name": "Bánh xèo Bà Dưỡng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "09:30",
+    "closingTime": "21:30",
+    "latitude": 16.05914524898794,
+    "longitude": 108.21628401234541,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "K280/23 Hoàng Diệu, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 78,
+    "name": "Yaua Muối",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 1500,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "23:00",
+    "latitude": 16.052371096816078,
+    "longitude": 108.23474826676242,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "59 Phan Huy Chú, An Hải Tây, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 79,
+    "name": "Bánh Tráng Trộn Bé Ù",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 16000,
+    "duration": 30,
+    "openingTime": "09:00",
+    "closingTime": "21:00",
+    "latitude": 16.058694878222653,
+    "longitude": 108.21326782398874,
+    "popularity": 0.6,
+    "tags": [
+      "food"
+    ],
+    "address": "256 Đ. Nguyễn Hoàng, Thạc Gián, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 80,
+    "name": "Quán ăn vặt 3colu",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 15000,
+    "duration": 30,
+    "openingTime": "15:30",
+    "closingTime": "21:30",
+    "latitude": 16.05486089239175,
+    "longitude": 108.22064175097493,
+    "popularity": 0.8,
+    "tags": [
+      "food"
+    ],
+    "address": "36 Nguyễn Bá Học, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 81,
+    "name": "Ăn vặt Tờ rinh",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 27500,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "23:00",
+    "latitude": 16.09294420639215,
+    "longitude": 108.2460771372119,
+    "popularity": 0.92,
+    "tags": [
+      "food"
+    ],
+    "address": "84 Trương Định, Mân Thái, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 82,
+    "name": "Bánh ép KHÁNH",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 16000,
+    "duration": 30,
+    "openingTime": "11:00",
+    "closingTime": "22:00",
+    "latitude": 16.068029656441865,
+    "longitude": 108.1997284983156,
+    "popularity": 0.68,
+    "tags": [
+      "food"
+    ],
+    "address": "93 Điện Biên Phủ, Chính Gián, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 83,
+    "name": "Ram Cuốn Cải",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "14:30",
+    "closingTime": "23:00",
+    "latitude": 16.07412503062941,
+    "longitude": 108.20779651377978,
+    "popularity": 0.84,
+    "tags": [
+      "food"
+    ],
+    "address": "337 Hải Phòng, Tân Chính, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 84,
+    "name": "Bánh Tráng Cô Tý",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 17500,
+    "duration": 30,
+    "openingTime": "15:00",
+    "closingTime": "22:00",
+    "latitude": 16.062869704277173,
+    "longitude": 108.21642636816738,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "172 Lê Đình Dương, Hải Châu 2, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 85,
+    "name": "Bê Thui Mười Cầu Mống",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 225000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 16.334589711615514,
+    "longitude": 108.15717956148421,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "138 Nguyễn Tri Phương, Thạc Gián, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 86,
+    "name": "Quán chè Xoa Xoa 103 Phan Thanh",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 21500,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "18:00",
+    "latitude": 16.063559543605617,
+    "longitude": 108.20882436816683,
+    "popularity": 0.58,
+    "tags": [
+      "food"
+    ],
+    "address": "103 Phan Thanh, Thạc Gián, Thanh Khê, Đà Nẵng"
+  },
+  {
+    "id": 87,
+    "name": "Quán kem bơ Thiên Thanh",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 17500,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:30",
+    "latitude": 16.033361580147552,
+    "longitude": 108.21234443933122,
+    "popularity": 0.86,
+    "tags": [
+      "food"
+    ],
+    "address": "73 Phạm Thế Hiển, Khuê Trung, Cẩm Lệ, Đà Nẵng"
+  },
+  {
+    "id": 88,
+    "name": "Quán Hải Sản Thời Cổ Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 155000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "23:00",
+    "latitude": 16.044027559805297,
+    "longitude": 108.24725995097491,
+    "popularity": 0.94,
+    "tags": [
+      "food"
+    ],
+    "address": "354/1 Võ Nguyên Giáp, Bắc Mỹ An, Ngũ Hành Sơn, Đà Nẵng"
+  },
+  {
+    "id": 89,
+    "name": "Bếp của ngoại",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 45000,
+    "duration": 30,
+    "openingTime": "10:00",
+    "closingTime": "22:00",
+    "latitude": 16.064518852699965,
+    "longitude": 108.2221802286489,
+    "popularity": 0.9,
+    "tags": [
+      "food"
+    ],
+    "address": "136B Yên Bái, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 90,
+    "name": "Tré Bà Đệ - Đặc sản Đà Nẵng",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 85000,
+    "duration": 30,
+    "openingTime": "08:00",
+    "closingTime": "22:00",
+    "latitude": 16.072141293466355,
+    "longitude": 108.21587317981054,
+    "popularity": 0.88,
+    "tags": [
+      "food"
+    ],
+    "address": "81 Hải Phòng, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 91,
+    "name": "Tàu hủ Xe Lam",
+    "city": "Da Nang",
+    "zoneCode": "Z1",
+    "zoneName": "Trung tâm Hải Châu",
+    "estimatedCost": 20000,
+    "duration": 30,
+    "openingTime": "06:00",
+    "closingTime": "22:30",
+    "latitude": 16.30748165051416,
+    "longitude": 108.22859627975382,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "174 - 176 Trần Phú, Phước Ninh, Hải Châu, Đà Nẵng"
+  },
+  {
+    "id": 92,
+    "name": "Hải sản Mộc Quán",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 185000,
+    "duration": 30,
+    "openingTime": "10:30",
+    "closingTime": "23:00",
+    "latitude": 16.064245692568097,
+    "longitude": 108.24150415097522,
+    "popularity": 0.96,
+    "tags": [
+      "food"
+    ],
+    "address": "26 Tô Hiến Thành, Phước Mỹ, Sơn Trà, Đà Nẵng"
+  },
+  {
+    "id": 93,
+    "name": "Hải sản Năm Đảnh",
+    "city": "Da Nang",
+    "zoneCode": "Z2",
+    "zoneName": "Ven biển Mỹ Khê - Sơn Trà",
+    "estimatedCost": 150000,
+    "duration": 30,
+    "openingTime": "10:30",
+    "closingTime": "22:00",
+    "latitude": 16.10238945587306,
+    "longitude": 108.25348442583913,
+    "popularity": 0.82,
+    "tags": [
+      "food"
+    ],
+    "address": "139/59/38/10 Trần Quang Khải, Thọ Quang, Sơn Trà, Đà Nẵng"
   }
 ]

@@ -1,34 +1,62 @@
 import { globalVectorStore } from './vectorStore.js';
 import { generateEmbedding } from './embedder.js';
+import { ENV } from '../../../config/env.config.js';
 import { logger } from '../../../utils/logger.js';
 
 export class KnowledgeRetriever {
   /**
-   * Truy xuất tri thức cẩm nang liên quan đến danh sách địa điểm đã được Backend chọn
+   * Truy xuất tri thức cẩm nang liên quan đến danh sách địa điểm theo từng thành phố.
+   * Không phụ thuộc placeId; dùng Semantic Search + ngưỡng minScore.
+   *
    * @param {any[]} places
+   * @param {string} [defaultCity]
+   * @returns {Promise<string[]>}
    */
-  async retrieveContextForPlaces(places) {
-    logger.info(`[RAG Retriever] Đang truy xuất tri thức bổ trợ cho ${places.length} địa điểm`);
+  async retrieveContextForPlaces(places, defaultCity) {
+    if (!Array.isArray(places) || places.length === 0) return [];
+
+    if (globalVectorStore.getTotalCount() === 0) {
+      logger.warn('[RAG Retriever] VectorStore đang rỗng, bỏ qua truy xuất cẩm nang');
+      return [];
+    }
+
+    // Khử trùng lặp địa điểm nếu trùng nhau trong lịch trình
+    const uniquePlaces = [];
+    const seen = new Set();
+    for (const p of places) {
+      const key = `${p.id || ''}_${p.name || ''}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        uniquePlaces.push(p);
+      }
+    }
+
+    logger.info(`[RAG Retriever] Đang truy xuất cẩm nang cho ${uniquePlaces.length} địa điểm`);
     const contexts = [];
 
-    for (const place of places) {
-      // 1. Kiểm tra trực tiếp theo placeId
-      const exactDocs = globalVectorStore.findKnowledgeByPlaceId(place.id);
-      if (exactDocs.length > 0) {
-        contexts.push(
-          `[CẨM NANG ĐỊA ĐIỂM: ${place.name}]:\n${exactDocs.map(d => `- ${d.title}: ${d.content}`).join('\n')}`
-        );
-        continue;
-      }
+    for (const place of uniquePlaces) {
+      const city = place.city || defaultCity;
+      const tagsText = Array.isArray(place.tags) && place.tags.length > 0
+        ? ` (${place.tags.join(', ')})`
+        : '';
+      const zoneText = place.zoneName ? ` tại khu vực ${place.zoneName}` : '';
 
-      // 2. Nếu chưa có exact match, truy xuất qua Semantic Search (Vector Embedding)
-      const query = `Kinh nghiệm du lịch, lưu ý ẩm thực và văn hóa tại ${place.name} ${place.city}`;
-      const queryVec = await generateEmbedding(query);
-      const topDocs = globalVectorStore.similaritySearch(queryVec, 2);
+      const query = `${place.name}${tagsText}${zoneText} ${city || ''}: kinh nghiệm tham quan, ẩm thực, lưu ý`.trim();
+      const queryVec = await generateEmbedding(query, 'query');
+
+      if (!queryVec) continue;
+
+      const topDocs = globalVectorStore.similaritySearch(queryVec, {
+        city,
+        topK: ENV.RAG_TOP_K,
+        minScore: ENV.RAG_MIN_SCORE
+      });
 
       if (topDocs.length > 0) {
         contexts.push(
-          `[GỢI Ý DU LỊCH CHO: ${place.name}]:\n${topDocs.map(d => `- ${d.title}: ${d.content}`).join('\n')}`
+          `[CẨM NANG CHO: ${place.name}]:\n${topDocs
+            .map(d => `- ${d.title} (score=${d.score}): ${d.content}`)
+            .join('\n')}`
         );
       }
     }

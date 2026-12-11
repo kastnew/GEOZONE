@@ -1,0 +1,770 @@
+[
+    {
+        "id": 1,
+        "name": "Chùa Cầu",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "09:00",
+        "closingTime": "22:00",
+        "latitude": 15.877311188126699, 
+        "longitude": 108.3260834530944,
+        "popularity": 0.99,
+        "tags": [
+            "culture",
+            "nightlife"
+        ],
+        "address": "Nguyễn Thị Minh Khai, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 2,
+        "name": "Hội Quán Phước Kiến",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 80000,
+        "duration": 60,
+        "openingTime": "07:00",
+        "closingTime": "18:00",
+        "latitude": 15.877670436038299, 
+        "longitude": 108.33054226446484,
+        "popularity": 0.88,
+        "tags": [
+            "culture"
+        ],
+        "address": "46 Trần Phú, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 3,
+        "name": "Nhà cổ Tấn Ký",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 80000,
+        "duration": 60,
+        "openingTime": "08:00",
+        "closingTime": "17:30",
+        "latitude": 15.87662655871674, 
+        "longitude": 108.32780881049224,
+        "popularity": 0.85,
+        "tags": [
+            "culture"
+        ],
+        "address": "101 Nguyễn Thái Học, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 4,
+        "name": "Nhà cổ Phùng Hưng",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 80000,
+        "duration": 60,
+        "openingTime": "08:00",
+        "closingTime": "18:00",
+        "latitude": 15.8821,
+        "longitude": 108.3484,
+        "popularity": 0.88,
+        "tags": [
+            "culture"
+        ],
+        "address": "4 Nguyễn Thị Minh Khai, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 5,
+        "name": "Chợ Hội An",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 100000,
+        "duration": 75,
+        "openingTime": "06:00",
+        "closingTime": "20:00",
+        "latitude": 15.877418483964115, 
+        "longitude": 108.33121895706057,
+        "popularity": 0.95,
+        "tags": [
+            "food",
+            "culture"
+        ],
+        "address": "01 Trần Phú, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 6,
+        "name": "Chợ lồng đèn",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 90,
+        "openingTime": "17:00",
+        "closingTime": "22:30",
+        "latitude": 15.876072555604477, 
+        "longitude": 108.3259236983971,
+        "popularity": 0.98,
+        "tags": [
+            "nightlife",
+            "culture"
+        ],
+        "address": "3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 7,
+        "name": "Bảo tàng Văn hóa Dân gian Hội An",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 80000,
+        "duration": 60,
+        "openingTime": "08:00",
+        "closingTime": "21:30",
+        "latitude": 15.8676,
+        "longitude": 108.3482,
+        "popularity": 0.85,
+        "tags": [
+            "culture"
+        ],
+        "address": "33 Nguyễn Thái Học, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 8,
+        "name": "Hội quán Quảng Đông",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 80000,
+        "duration": 45,
+        "openingTime": "07:30",
+        "closingTime": "17:30",
+        "latitude": 16.056798791173616, 
+        "longitude": 108.40217227327311,
+        "popularity": 0.88,
+        "tags": [
+            "culture"
+        ],
+        "address": "176 Trần Phú, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 9,
+        "name": "Cơm Gà Bà Buội",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 60000,
+        "duration": 45,
+        "openingTime": "10:00",
+        "closingTime": "20:30",
+        "latitude": 15.8932,
+        "longitude": 108.3393,
+        "popularity": 0.93,
+        "tags": [
+            "food"
+        ],
+        "address": "22 Phan Châu Trinh, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 10,
+        "name": "Bánh mì Phượng",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 40000,
+        "duration": 30,
+        "openingTime": "06:30",
+        "closingTime": "21:30",
+        "latitude": 15.878558775885146, 
+        "longitude": 108.33204360957448,
+        "popularity": 0.87,
+        "tags": [
+            "food"
+        ],
+        "address": "2b Phan Châu Trinh, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 11,
+        "name": "Miếu Quan Công",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "07:00",
+        "closingTime": "17:30",
+        "latitude": 15.877569889518995, 
+        "longitude": 108.33136281710952,
+        "popularity": 0.81,
+        "tags": [
+            "culture"
+        ],
+        "address": "24 Trần Phú, Old Town, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 12,
+        "name": "Đảo ký ức Hội An",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 250000,
+        "duration": 180,
+        "openingTime": "16:00",
+        "closingTime": "22:00",
+        "latitude": 15.875254215073449, 
+        "longitude": 108.33876325282068,
+        "popularity": 0.95,
+        "tags": [
+            "culture",
+            "nightlife"
+        ],
+        "address": "200 Nguyễn Tri Phương, Rẽ trái, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 13,
+        "name": "Chợ Đêm Hội An",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 100000,
+        "duration": 75,
+        "openingTime": "15:00",
+        "closingTime": "21:00",
+        "latitude": 15.878656102693961, 
+        "longitude": 108.33187631145783,
+        "popularity": 0.94,
+        "tags": [
+            "food",
+            "culture",
+            "nightlife"
+        ],
+        "address": "01 Phan Châu Trinh, Old Town, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 14,
+        "name": "Bến thuyền thả hoa đăng trên sông Hoài",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 30000,
+        "duration": 60,
+        "openingTime": "17:30",
+        "closingTime": "21:30",
+        "latitude": 15.876608031594323, 
+        "longitude": 108.32690907282706,
+        "popularity": 0.87,
+        "tags": [
+            "nightlife",
+            "nature",
+            "culture"
+        ],
+        "address": "136 Nguyễn Thái Học, Old Town, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 15,
+        "name": "Bến thuyền sông Hoài",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 150000,
+        "duration": 45,
+        "openingTime": "08:00",
+        "closingTime": "21:30",
+        "latitude": 15.873419230718378, 
+        "longitude": 108.32590056200695,
+        "popularity": 0.77,
+        "tags": [
+            "nature"
+        ],
+        "address": "An Hội, Hội An, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 16,
+        "name": "Cầu An Hội",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 30,
+        "openingTime": "00:00",
+        "closingTime": "23:59",
+        "latitude": 15.8833,
+        "longitude": 108.3274,
+        "popularity": 0.9,
+        "tags": [
+            "culture",
+            "nightlife",
+						"cafe"
+        ],
+        "address": "An Hội, Hội An, Quảng Nam"
+    },
+    {
+        "id": 17,
+        "name": "Khu cà phê nhìn ra sông Hoài",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 60000,
+        "duration": 60,
+        "openingTime": "07:00",
+        "closingTime": "22:30",
+        "latitude": 15.8663,
+        "longitude": 108.3268,
+        "popularity": 0.91,
+        "tags": [
+            "food",
+            "nature",
+						"cafe"
+        ],
+        "address": "Bạch Đằng / Nguyễn Phúc Chu, Hội An, Quảng Nam"
+    },
+    {
+        "id": 21,
+        "name": "Chè Bà Thọ",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 30000,
+        "duration": 45,
+        "openingTime": "09:00",
+        "closingTime": "21:00",
+        "latitude": 15.881157001967543, 
+        "longitude": 108.32695511726507,
+        "popularity": 0.95,
+        "tags": [
+            "food"
+        ],
+        "address": "621/4 Đ. Hai Bà Trưng, Hội An, Đà Nẵng"
+    },
+    {
+        "id": 22,
+        "name": "Ngã ba sông Thu Bồn - sông Hoài",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 45,
+        "openingTime": "06:00",
+        "closingTime": "20:00",
+        "latitude": 15.873,
+        "longitude": 108.3402,
+        "popularity": 0.82,
+        "tags": [
+            "nature",
+            "adventure"
+        ],
+        "address": "Cẩm Nam, Hội An, Quảng Nam"
+    },
+    {
+        "id": 23,
+        "name": "Bờ kè An Hội",
+        "city": "Hoi An",
+        "zoneCode": "HA1",
+        "zoneName": "Phường Hội An",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "05:30",
+        "closingTime": "22:00",
+        "latitude": 15.8685,
+        "longitude": 108.3208,
+        "popularity": 0.8,
+        "tags": [
+            "nature"
+        ],
+        "address": "An Hội, Hội An, Quảng Nam"
+    },
+    {
+        "id": 24,
+        "name": "Rừng dừa Bảy Mẫu",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 150000,
+        "duration": 120,
+        "openingTime": "07:00",
+        "closingTime": "17:30",
+        "latitude": 15.874937941997715, 
+        "longitude": 108.37622191324947,
+        "popularity": 0.97,
+        "tags": [
+            "nature",
+            "adventure",
+            "culture"
+        ],
+        "address": "Thôn Thanh Tam, Hội An Đông, Đà Nẵng"
+    },
+    {
+        "id": 25,
+        "name": "Trải nghiệm thuyền thúng Rừng dừa Bảy Mẫu",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 150000,
+        "duration": 75,
+        "openingTime": "07:30",
+        "closingTime": "17:00",
+        "latitude": 15.8507,
+        "longitude": 108.3824,
+        "popularity": 0.95,
+        "tags": [
+            "adventure",
+            "culture"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 26,
+        "name": "Bến nước Cẩm Thanh",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:30",
+        "closingTime": "17:30",
+        "latitude": 15.8647,
+        "longitude": 108.3638,
+        "popularity": 0.82,
+        "tags": [
+            "culture",
+            "nature"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 27,
+        "name": "Lớp học nấu ăn Cẩm Thanh",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 400000,
+        "duration": 150,
+        "openingTime": "09:00",
+        "closingTime": "16:00",
+        "latitude": 15.869623481917062, 
+        "longitude": 108.36821696728806,
+        "popularity": 0.99,
+        "tags": [
+            "food",
+            "culture"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 28,
+        "name": "Cầu Cửa Đại",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 0,
+        "duration": 30,
+        "openingTime": "00:00",
+        "closingTime": "23:59",
+        "latitude": 15.8679,
+        "longitude": 108.3578,
+        "popularity": 0.84,
+        "tags": [
+            "nature"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 29,
+        "name": "Vườn dừa nước ven sông Thu Bồn",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "07:00",
+        "closingTime": "17:30",
+        "latitude": 15.8671,
+        "longitude": 108.3761,
+        "popularity": 0.8,
+        "tags": [
+            "nature"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 30,
+        "name": "Nhà hàng Hải Sản Bé Nhi",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 220000,
+        "duration": 90,
+        "openingTime": "10:00",
+        "closingTime": "23:00",
+        "latitude": 15.89157557376976, 
+        "longitude": 108.37628581368493,
+        "popularity": 0.83,
+        "tags": [
+            "food"
+        ],
+        "address": "Âu Cơ, Hội An Đông, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 31,
+        "name": "Đường xe đạp xuyên rừng dừa Cẩm Thanh",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 50000,
+        "duration": 75,
+        "openingTime": "06:30",
+        "closingTime": "18:00",
+        "latitude": 15.8497,
+        "longitude": 108.3838,
+        "popularity": 0.85,
+        "tags": [
+            "nature",
+            "adventure"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 32,
+        "name": "Bến thuyền nhỏ Cẩm Thanh",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 100000,
+        "duration": 60,
+        "openingTime": "07:00",
+        "closingTime": "17:30",
+        "latitude": 15.8761,
+        "longitude": 108.3646,
+        "popularity": 0.77,
+        "tags": [
+            "nature"
+        ],
+        "address": "Cẩm Thanh, Hội An, Quảng Nam"
+    },
+    {
+        "id": 33,
+        "name": "Khu Du lịch Sinh thái Vạn Dừa",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 120000,
+        "duration": 90,
+        "openingTime": "08:00",
+        "closingTime": "18:00",
+        "latitude": 15.8609,
+        "longitude": 108.3789,
+        "popularity": 0.78,
+        "tags": [
+            "nature"
+        ],
+        "address": "Thôn Vạn Lăng, Hội An Đông, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 34,
+        "name": "Biển An Bàng",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 0,
+        "duration": 150,
+        "openingTime": "05:30",
+        "closingTime": "19:30",
+        "latitude": 15.915303267075316, 
+        "longitude": 108.34126791774922,
+        "popularity": 0.97,
+        "tags": [
+            "beach",
+            "nature",
+            "adventure"
+        ],
+        "address": "Hai Bà Trưng, Cẩm An, Hội An, Quảng Nam"
+    },
+    {
+        "id": 35,
+        "name": "Biển Cửa Đại",
+        "city": "Hoi An",
+        "zoneCode": "HA2",
+        "zoneName": "Phường Hội An Đông",
+        "estimatedCost": 0,
+        "duration": 120,
+        "openingTime": "05:30",
+        "closingTime": "19:00",
+        "latitude": 15.9165,
+        "longitude": 108.3352,
+        "popularity": 0.88,
+        "tags": [
+            "beach",
+            "nature"
+        ],
+        "address": "Cửa Đại, Hội An, Quảng Nam"
+    },
+    {
+        "id": 36,
+        "name": "Beach club ven biển An Bàng",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 150000,
+        "duration": 120,
+        "openingTime": "08:00",
+        "closingTime": "21:00",
+        "latitude": 15.917382977410515, 
+        "longitude": 108.33890656065056,
+        "popularity": 0.92,
+        "tags": [
+            "beach",
+            "nightlife",
+            "food"
+        ],
+        "address": "An Bang Beach, Road, Hội An Tây, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 38,
+        "name": "Biển Tân Thành",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 0,
+        "duration": 90,
+        "openingTime": "05:30",
+        "closingTime": "19:00",
+        "latitude": 16.019273381711226, 
+        "longitude": 108.32964105465095,
+        "popularity": 0.88,
+        "tags": [
+            "beach",
+            "nature"
+        ],
+        "address": "Tân Thành, Cẩm An, Hội An, Quảng Nam"
+    },
+    {
+        "id": 39,
+        "name": "Nhà hàng hải sản Tuyết biển An Bàng",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 250000,
+        "duration": 90,
+        "openingTime": "10:00",
+        "closingTime": "22:00",
+        "latitude": 16.087823345210698, 
+        "longitude": 108.31836572647448,
+        "popularity": 0.89,
+        "tags": [
+            "food",
+            "beach"
+        ],
+        "address": "An Bàng, Cẩm An, Hội An, Quảng Nam"
+    },
+    {
+        "id": 41,
+        "name": "Làng chài An Bàng",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 0,
+        "duration": 60,
+        "openingTime": "06:00",
+        "closingTime": "17:00",
+        "latitude": 15.8981,
+        "longitude": 108.3486,
+        "popularity": 0.81,
+        "tags": [
+            "culture",
+            "food"
+        ],
+        "address": "An Bàng, Cẩm An, Hội An, Quảng Nam"
+    },
+    {
+        "id": 44,
+        "name": "Làng rau Trà Quế",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 150000,
+        "duration": 90,
+        "openingTime": "08:00",
+        "closingTime": "17:00",
+        "latitude": 15.900980932012008, 
+        "longitude": 108.33829589966952,
+        "popularity": 0.95,
+        "tags": [
+            "nature",
+            "culture",
+            "food"
+        ],
+        "address": "Cẩm Hà, Hội An, Quảng Nam"
+    },
+    {
+        "id": 45,
+        "name": "Làng gốm Thanh Hà",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 35000,
+        "duration": 90,
+        "openingTime": "08:00",
+        "closingTime": "18:30",
+        "latitude": 15.878172152543845, 
+        "longitude": 108.30021793747882,
+        "popularity": 0.94,
+        "tags": [
+            "culture"
+        ],
+        "address": "Phạm Phán, Hội An Tây, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 46,
+        "name": "Công viên Đất Nung Thanh Hà",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 100000,
+        "duration": 90,
+        "openingTime": "08:30",
+        "closingTime": "17:30",
+        "latitude": 15.878123233105677, 
+        "longitude": 108.30013448165681,
+        "popularity": 0.91,
+        "tags": [
+            "culture"
+        ],
+        "address": "Khối Nam Diêu Duy Tân, Hội An Tây, Đà Nẵng, Việt Nam"
+    },
+    {
+        "id": 50,
+        "name": "Quán đặc sản Trà Quế",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 350000,
+        "duration": 60,
+        "openingTime": "07:00",
+        "closingTime": "20:00",
+        "latitude": 15.903805413249023, 
+        "longitude": 108.33855315762999,
+        "popularity": 0.87,
+        "tags": [
+            "food"
+        ],
+        "address": "Đ. Hai Bà Trưng, Làng rau Trà Quế, Hội An Tây, Đà Nẵng"
+    },
+    {
+        "id": 54,
+        "name": "Lớp làm gốm thủ công Thanh Hà",
+        "city": "Hoi An",
+        "zoneCode": "HA3",
+        "zoneName": "Phường Hội An Tây",
+        "estimatedCost": 180000,
+        "duration": 90,
+        "openingTime": "08:30",
+        "closingTime": "17:00",
+        "latitude": 15.8988,
+        "longitude": 108.3235,
+        "popularity": 0.87,
+        "tags": [
+            "culture",
+            "adventure"
+        ],
+        "address": "Thanh Hà, Hội An, Quảng Nam"
+    }
+]

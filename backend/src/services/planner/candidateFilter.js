@@ -141,21 +141,48 @@ export async function filterCandidatePlaces(request) {
     }
   }
 
-  // 4. RÀNG BUỘC 2: Kiểm tra Đa dạng Phân vùng (Zone Diversity)
+  // 4. Đảm bảo mỗi ngày có ít nhất 2 địa điểm `food` (tối thiểu days * 2 điểm food)
+  const hasFoodTag = p =>
+    Array.isArray(p.tags) && p.tags.some(t => String(t).toLowerCase() === 'food');
+  const minRequiredFood = days * 2;
+  const existingPlaceIds = new Set(filteredPlaces.map(p => Number(p.id)));
+  let currentFoodCount = filteredPlaces.filter(hasFoodTag).length;
+
+  if (currentFoodCount < minRequiredFood) {
+    const cityFoodPlaces = await fetchCityPlacesSafe(city, ['food']);
+    const validFoodPlaces = cityFoodPlaces
+      .filter(p => !existingPlaceIds.has(Number(p.id)))
+      .filter(p => {
+        const cost = p.estimatedCost || 0;
+        const rating = p.rating || 4.0;
+        const duration = p.duration || 60;
+        if (cost === 0) return true;
+        return cost <= maxSinglePlaceCost && rating >= 3.0 && duration <= 360;
+      })
+      .sort((a, b) => (b.popularity || 0) * (b.rating || 4) - (a.popularity || 0) * (a.rating || 4));
+
+    for (const foodPlace of validFoodPlaces) {
+      filteredPlaces.push(foodPlace);
+      existingPlaceIds.add(Number(foodPlace.id));
+      currentFoodCount++;
+      if (currentFoodCount >= minRequiredFood) break;
+    }
+  }
+
+  // 5. RÀNG BUỘC 2: Kiểm tra Đa dạng Phân vùng (Zone Diversity)
   const presentZoneIds = new Set(filteredPlaces.map(p => p.zoneId));
-  const existingPlaceIds = new Set(filteredPlaces.map(p => p.id));
 
   const isZoneDeficient = presentZoneIds.size < Math.min(days, 3);
   const isQuantityDeficient = filteredPlaces.length < minRequiredCandidates;
 
-  // 5. Fallback thông minh: Nếu thiếu Zone hoặc thiếu số lượng địa điểm
+  // 6. Fallback thông minh: Nếu thiếu Zone hoặc thiếu số lượng địa điểm
   if (isZoneDeficient || isQuantityDeficient) {
     logger.warn(`[Planner] Cần bổ sung ứng viên: Hiện có ${filteredPlaces.length} điểm, ${presentZoneIds.size} Zones (Kỳ vọng: tối thiểu ${minRequiredCandidates} điểm, ${days} Zones)`);
 
     const fallbackPlaces = await fetchCityPlacesSafe(city, []);
 
     const sortedFallback = fallbackPlaces
-      .filter(p => !existingPlaceIds.has(p.id))
+      .filter(p => !existingPlaceIds.has(Number(p.id)))
       .filter(p => (p.estimatedCost || 0) <= maxSinglePlaceCost)
       .sort((a, b) => (b.popularity || 0) * (b.rating || 4) - (a.popularity || 0) * (a.rating || 4));
 
@@ -163,7 +190,7 @@ export async function filterCandidatePlaces(request) {
     for (const place of sortedFallback) {
       if (!presentZoneIds.has(place.zoneId)) {
         filteredPlaces.push(place);
-        existingPlaceIds.add(place.id);
+        existingPlaceIds.add(Number(place.id));
         presentZoneIds.add(place.zoneId);
       }
       if (filteredPlaces.length >= minRequiredCandidates && presentZoneIds.size >= days) {
@@ -174,9 +201,9 @@ export async function filterCandidatePlaces(request) {
     // Ưu tiên 2: Nếu vẫn chưa đủ số lượng tối thiểu, nạp tiếp các điểm phổ biến còn lại
     if (filteredPlaces.length < minRequiredCandidates) {
       for (const place of sortedFallback) {
-        if (!existingPlaceIds.has(place.id)) {
+        if (!existingPlaceIds.has(Number(place.id))) {
           filteredPlaces.push(place);
-          existingPlaceIds.add(place.id);
+          existingPlaceIds.add(Number(place.id));
         }
         if (filteredPlaces.length >= minRequiredCandidates) {
           break;
@@ -185,6 +212,6 @@ export async function filterCandidatePlaces(request) {
     }
   }
 
-  logger.info(`[Planner] Hoàn tất lọc ứng viên: ${filteredPlaces.length} địa điểm trên ${presentZoneIds.size} Zones`);
+  logger.info(`[Planner] Hoàn tất lọc ứng viên: ${filteredPlaces.length} địa điểm (${currentFoodCount} điểm food) trên ${presentZoneIds.size} Zones`);
   return filteredPlaces;
 }

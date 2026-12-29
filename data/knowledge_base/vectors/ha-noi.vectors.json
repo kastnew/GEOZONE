@@ -3,7 +3,7 @@
   "embeddingModel": "Xenova/multilingual-e5-small",
   "chunkSize": 800,
   "chunkOverlap": 120,
-  "generatedAt": "2026-12-11T09:20:39.945Z",
+  "generatedAt": "2026-12-29T09:57:02.707Z",
   "chunks": [
     {
       "id": "ha-noi_1",
